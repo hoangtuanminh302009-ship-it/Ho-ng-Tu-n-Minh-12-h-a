@@ -1,0 +1,551 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Không học hoá</title>
+<meta name="claude:search" content="Trang học tiếng Việt về tổng hợp hợp chất hữu cơ qua nhiều bước. Người xem chuyển giữa chuỗi phản ứng của benzocain, paracetamol, ibuprofen, lidocain, anethol, raspberry ketone, platynecin, tamiflu, laurenene và byssochlamic acid, mở từng bước để xem vì sao chọn tác nhân, rồi dùng thanh trượt tính hiệu suất tổng thể. Nền xanh xám nhạt hoặc tối, nhấn màu cobalt.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;600;800&display=swap">
+<style>
+:root{--bg:#f1f5f9;--fg:#0f1e33;--mut:#52627a;--card:#fff;--line:#cfd9e6;--acc:#1d4ed8;--rg:#0e6b73;--soft:#e2f1f2;color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0b1320;--fg:#e5edf7;--mut:#94a7c0;--card:#111c2e;--line:#24344d;--acc:#7aa7ff;--rg:#5fd3c4;--soft:#12303a;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0b1320;--fg:#e5edf7;--mut:#94a7c0;--card:#111c2e;--line:#24344d;--acc:#7aa7ff;--rg:#5fd3c4;--soft:#12303a;color-scheme:dark}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*,*::before,*::after{box-sizing:inherit}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.65 "Be Vietnam Pro",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+main{max-width:820px;margin:0 auto;padding:0 18px 56px}
+header{padding:48px 0 22px}
+h1{font-size:clamp(2rem,7vw,3.2rem);line-height:1.12;font-weight:800;letter-spacing:-.01em;margin:0 0 .4em}
+h2{font-size:1.4rem;font-weight:800;margin:2.4em 0 .6em}
+h3{font-size:1.05rem;margin:1.6em 0 .2em}
+p{margin:.5em 0}
+.lead{font-size:1.1rem;color:var(--mut);max-width:60ch}
+.note{font-size:.85rem;color:var(--mut);max-width:60ch}
+.tabs{display:flex;gap:8px;overflow-x:auto;padding-bottom:6px}
+.tabs button{font:inherit;font-weight:600;white-space:nowrap;cursor:pointer;border:1px solid var(--line);background:var(--card);color:var(--fg);border-radius:999px;padding:8px 18px}
+.tabs button[aria-selected=true]{background:var(--acc);border-color:var(--acc);color:var(--bg)}
+:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
+.desc{color:var(--mut);margin:14px 0 8px;max-width:64ch}
+ol.steps{list-style:none;margin:12px 0 0;padding:0}
+.step{display:flex;gap:14px;position:relative;padding-bottom:20px}
+.step::before{content:"";position:absolute;left:15px;top:34px;bottom:2px;width:2px;background:var(--line)}
+.step:last-child::before{display:none}
+.n{flex:none;width:32px;height:32px;border-radius:50%;background:var(--acc);color:var(--bg);display:grid;place-items:center;font-weight:800;font-size:.9rem}
+.b{flex:1;min-width:0}
+.b h4{margin:2px 0 0;font-size:1rem}
+.rx{font-weight:600;margin:.3em 0 .5em;overflow-wrap:anywhere}
+.rx i{color:var(--acc);font-style:normal;padding:0 6px}
+.cond{display:inline-block;background:var(--soft);color:var(--rg);font-weight:600;font-size:.86rem;border-radius:6px;padding:3px 10px}
+details{margin-top:8px;color:var(--mut);font-size:.93rem}
+summary{cursor:pointer;color:var(--acc);font-weight:600}
+.bar{height:10px;border-radius:5px;background:var(--soft);overflow:hidden;max-width:420px}
+.bar span{display:block;height:100%;background:var(--acc)}
+.pr{display:grid;gap:0 32px;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));margin:0}
+.pr div{border-top:2px solid var(--line);padding:12px 0 18px}
+.pr dt{font-weight:800}
+.pr dd{margin:.3em 0 0;color:var(--mut);font-size:.95rem}
+.calc{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:18px}
+.calc label{display:flex;justify-content:space-between;font-weight:600;margin-top:14px}
+input[type=range]{width:100%;accent-color:var(--acc)}
+.big{font-size:2.8rem;font-weight:800;color:var(--acc);line-height:1.1;margin-top:16px}
+footer{margin-top:40px;color:var(--mut);font-size:.85rem}
+.rxn{display:flex;align-items:flex-start;gap:4px;margin:.6em 0}
+.rxn figure{flex:0 1 104px;min-width:0;margin:0;text-align:center}
+.rxn svg{display:block;width:100%;height:auto;color:var(--fg)}
+.rxn svg text{fill:currentColor;stroke:none;font:12px "Be Vietnam Pro",system-ui,sans-serif}
+.rxn figcaption{font-size:.76rem;line-height:1.3;color:var(--mut);overflow-wrap:anywhere}
+.ar{flex:none;margin-top:55px;font-size:1.4rem;line-height:1;color:var(--acc)}
+.ov{overflow-x:auto;padding-bottom:10px;border-bottom:1px solid var(--line)}
+.ov figure{flex:none;width:auto}
+.q{width:170px;height:124px;border:2px dashed var(--line);border-radius:10px;display:grid;place-items:center;font-size:2.2rem;font-weight:800;color:var(--acc)}
+a{color:var(--acc)}
+nav{display:flex;gap:6px 16px;flex-wrap:wrap;align-items:center;padding:16px 0;border-bottom:1px solid var(--line)}
+nav b{font-weight:800;margin-right:auto;font-size:1.05rem}
+nav a{color:var(--mut);text-decoration:none;font-weight:600;font-size:.93rem;cursor:pointer}
+nav a[aria-current="page"]{color:var(--acc)}
+.theme-btn{font:inherit;font-size:.85rem;font-weight:600;cursor:pointer;border:1px solid var(--line);background:var(--card);color:var(--fg);border-radius:999px;padding:4px 12px;line-height:1.4}
+.theme-btn:hover{border-color:var(--acc)}
+.cats{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));margin:22px 0 8px}
+.cat{display:block;text-decoration:none;color:var(--fg);background:var(--card);border:1px solid var(--line);border-radius:12px;padding:18px;cursor:pointer}
+.cat:hover{border-color:var(--acc)}
+.cat h3{margin:0 0 .3em;font-size:1.2rem}
+.cat p{margin:.3em 0;color:var(--mut);font-size:.93rem}
+.cat .m{color:var(--acc);font-weight:600}
+sub,sup{font-size:.72em;line-height:0}
+.rxn figcaption b{color:var(--fg);font-weight:600}
+.rx2{display:flex;flex-direction:column;align-items:flex-start;gap:4px;margin:.6em 0}
+.rx2 figure{margin:0}
+.dn{display:flex;align-items:center;gap:10px;margin:2px 0 2px 24px}
+.dn b{font-size:1.5rem;line-height:1;color:var(--acc)}
+figure svg{display:block;color:var(--fg)}
+figure svg text{fill:currentColor;stroke:none;font:12px "Be Vietnam Pro",system-ui,sans-serif}
+figcaption{font-size:.78rem;line-height:1.3;color:var(--mut)}
+figcaption b{color:var(--fg);font-weight:600}
+.ov .ar{margin-top:51px}
+</style>
+</head>
+<body>
+<main>
+<nav id="nav">
+  <b>Không học hoá</b>
+  <a href="#home" data-route="home">Trang chủ</a>
+  <a href="#dp" data-route="dp">Dược phẩm</a>
+  <a href="#tn" data-route="tn">Hợp chất tự nhiên</a>
+  <a href="#lab" data-route="lab">Luyện tập</a>
+  <button type="button" class="theme-btn" id="theme-toggle" aria-label="Đổi giao diện sáng tối">Tối</button>
+</nav>
+<section id="v-home">
+<header>
+<h1>Không học hoá</h1>
+<p class="lead">Tổng hợp hợp chất hữu cơ qua nhiều bước, xem từng bước một. Chọn một nhóm chất bên dưới để bắt đầu.</p>
+<p class="note">Nội dung mang tính giáo dục, chỉ nêu tác nhân và lý do chọn lọc. Mọi thí nghiệm thực tế cần có người hướng dẫn và trang bị an toàn phù hợp.</p>
+</header>
+<div class="cats" id="cats"></div>
+</section>
+<section id="v-cat" hidden>
+<h2 id="ct"></h2><p class="desc" id="cd"></p>
+<p class="note">Cách đọc hình: vòng benzen vẽ theo cấu trúc Kekulé với 3 nối đôi. Mỗi đỉnh hoặc đầu mút không ghi chữ là một nguyên tử C, còn H gắn với C không vẽ ra.</p>
+<div class="tabs" role="tablist" id="tabs"></div>
+<div id="panel" role="tabpanel"></div>
+</section>
+<section id="v-lab" hidden>
+<h2>Tự kiểm tra bằng thẻ</h2>
+<p class="desc">Mỗi thẻ là một bước phản ứng lấy từ các chuỗi ở mục Dược phẩm và Hợp chất tự nhiên. Chọn thứ cần đoán, nghĩ trước, rồi bấm Hiện đáp án để đối chiếu. Cách học này mượn ý tưởng của Chemistry By Design.</p>
+<div class="tabs" role="tablist" aria-label="Chế độ thẻ tự kiểm tra" id="fm"></div>
+<div class="calc" id="fc" role="tabpanel"></div>
+<div class="tabs" style="margin-top:10px"><button type="button" id="rv">Hiện đáp án</button><button type="button" id="nx">Thẻ tiếp theo</button></div>
+
+<h2>Bốn nguyên tắc khi thiết kế chuỗi tổng hợp</h2>
+<dl class="pr">
+<div><dt>Phân tích ngược</dt><dd>Bắt đầu từ phân tử đích, “cắt” ngược từng liên kết để tìm tiền chất đơn giản hơn cho đến khi gặp nguyên liệu sẵn có.</dd></div>
+<div><dt>Thứ tự các bước</dt><dd>Nhóm thế đã có quyết định vị trí của nhóm thế kế tiếp. Đổi thứ tự có thể cho sản phẩm hoàn toàn khác.</dd></div>
+<div><dt>Tính chọn lọc</dt><dd>Phản ứng phải xảy ra đúng nhóm chức, đúng vị trí và đúng cấu hình lập thể.</dd></div>
+<div><dt>Nhóm bảo vệ</dt><dd>Che tạm nhóm chức dễ phản ứng như –OH hoặc –NH<sub>2</sub>, thực hiện bước cần thiết rồi gỡ ra. Mỗi lần che và gỡ là thêm hai bước.</dd></div>
+</dl>
+
+<h2>Vì sao chuỗi dài làm hao hụt nhiều</h2>
+<div class="calc">
+<p>Hiệu suất tổng bằng tích hiệu suất từng bước. Kéo thanh trượt để thấy chuỗi càng dài thì lượng sản phẩm cuối càng nhỏ.</p>
+<label for="n">Số bước <output id="vn"></output></label>
+<input id="n" type="range" min="1" max="20" value="6">
+<label for="y">Hiệu suất mỗi bước <output id="vy"></output></label>
+<input id="y" type="range" min="40" max="100" value="85">
+<div class="big" id="res"></div>
+<p id="txt"></p>
+</div>
+
+<h2>Học thêm từ Chemistry By Design</h2>
+<p class="desc">Chemistry By Design là website và ứng dụng miễn phí do GS Jon T. Njardarson (Đại học Arizona) tạo ra. Mỗi chuỗi tổng hợp hợp chất tự nhiên hoặc dược phẩm được tách thành từng bước, hiển thị chất đầu, tác nhân và sản phẩm, để người học tự đoán phần còn thiếu. Theo thông báo của nhóm tác giả, cơ sở dữ liệu đã đạt khoảng 3000 chuỗi vào tháng 5/2022. Sau khi quen các ví dụ trên trang này, bạn có thể luyện đọc những chuỗi phức tạp hơn ở đó.</p>
+<p class="desc">Các chuỗi và lời giải thích trong trang này do mình viết riêng, chỉ mượn cách học bằng thẻ. Trích dẫn nguồn: Draghici, C.; Njardarson, J. T. J. Chem. Educ. 2012, 89, 1080–1082. <a href="https://chemistrybydesign.oia.arizona.edu" target="_blank" rel="noopener">Mở Chemistry By Design</a></p>
+</section>
+<footer>Đọc thêm: Clayden, Organic Chemistry; Warren, Organic Synthesis: The Disconnection Approach.</footer>
+</main>
+
+<script>
+const D=[
+{c:"dp",k:"Benzocain",t:"Thuốc gây tê tại chỗ, tổng hợp từ toluen qua 4 bước. Phân tích ngược: este ← axit p-aminobenzoic ← axit p-nitrobenzoic ← p-nitrotoluen ← toluen.",r:[{s:[
+["Nitro hóa","Toluen","p-Nitrotoluen","HNO₃ / H₂SO₄ đặc","Nhóm –CH₃ định hướng vào vị trí ortho và para. Đồng phân para được tách khỏi ortho bằng kết tinh."],
+["Oxi hóa mạch nhánh","p-Nitrotoluen","Axit p-nitrobenzoic","KMnO₄, đun nóng","Đổi –CH₃ thành –COOH sau khi đã nitro hóa. Nếu oxi hóa trước, –COOH định hướng meta và nhóm nitro vào sai vị trí."],
+["Khử nhóm nitro","Axit p-nitrobenzoic","Axit p-aminobenzoic","Fe / HCl hoặc H₂, Pd/C","–NO₂ chuyển thành –NH₂ mà không làm hỏng nhóm –COOH."],
+["Este hóa Fischer","Axit p-aminobenzoic","Benzocain","C₂H₅OH dư, H₂SO₄ xúc tác","Phản ứng thuận nghịch nên dùng ancol dư để dịch chuyển cân bằng. Nhóm amin bị proton hóa nên cần axit đủ, sau đó trung hòa để thu sản phẩm."]]}]},
+{c:"dp",k:"Paracetamol",t:"Thuốc giảm đau, hạ sốt, tổng hợp từ phenol qua 3 bước. Phân tích ngược: amit ← p-aminophenol ← p-nitrophenol ← phenol.",r:[{s:[
+["Nitro hóa","Phenol","p-Nitrophenol","HNO₃ loãng, nhiệt độ thấp","–OH hoạt hóa vòng rất mạnh nên dùng axit loãng để tránh thế nhiều lần. o-Nitrophenol bay hơi theo hơi nước nhờ liên kết hiđro nội phân tử, nhờ đó tách được khỏi đồng phân para."],
+["Khử nhóm nitro","p-Nitrophenol","p-Aminophenol","H₂, Pd/C hoặc Fe / HCl","Tạo nhóm –NH₂ có tính nucleophin mạnh cho bước kế tiếp."],
+["Axetyl hóa chọn lọc","p-Aminophenol","Paracetamol","Anhiđrit axetic ((CH₃CO)₂O)","–NH₂ nucleophin mạnh hơn –OH nên bị axetyl hóa trước. Tính chọn lọc tự nhiên này giúp không cần nhóm bảo vệ."]]}]},
+{c:"dp",k:"Ibuprofen",t:"Thuốc kháng viêm không steroid. Hai quy trình công nghiệp cùng xuất phát từ isobutylbenzen nhưng khác rõ về số bước và lượng chất thải.",r:[
+{h:"Quy trình Boots (thập niên 1960): 6 bước",ae:40,s:[
+["Axyl hóa Friedel–Crafts","Isobutylbenzen","4-Isobutylaxetophenon","(CH₃CO)₂O, AlCl₃","Nhóm axyl vào vị trí para vì nhóm isobutyl cồng kềnh. AlCl₃ dùng lượng lớn và thành chất thải."],
+["Phản ứng Darzens","4-Isobutylaxetophenon","Este epoxit","ClCH₂COOC₂H₅, C₂H₅ONa","Nối thêm một nguyên tử cacbon vào mạch."],
+["Thủy phân, decacboxyl hóa","Este epoxit","Anđehit","H₃O⁺","Mở vòng epoxit và mất CO₂ để tạo anđehit."],
+["Tạo oxim","Anđehit","Oxim","NH₂OH","Chuẩn bị chuyển nhóm –CHO thành nhóm cacboxyl qua nitrin."],
+["Tách nước","Oxim","Nitrin","(CH₃CO)₂O, đun nóng","Biến –CH=NOH thành –C≡N."],
+["Thủy phân nitrin","Nitrin","Ibuprofen","H₃O⁺, đun nóng","–C≡N thành –COOH."]]},
+{h:"Quy trình BHC (thập niên 1990): 3 bước",ae:77,s:[
+["Axyl hóa Friedel–Crafts","Isobutylbenzen","4-Isobutylaxetophenon","(CH₃CO)₂O, HF thu hồi","HF vừa là xúc tác vừa là dung môi và được thu hồi để dùng lại, nên không tạo chất thải vô cơ như AlCl₃."],
+["Hiđro hóa","4-Isobutylaxetophenon","1-(4-Isobutylphenyl)etanol","H₂, Raney Ni","Khử nhóm cacbonyl thành ancol bậc hai."],
+["Cacbonyl hóa","Ancol","Ibuprofen","CO, xúc tác Pd","Gắn thẳng nhóm –COOH bằng CO, rút ngắn chuỗi so với quy trình cũ."]]}]}
+,
+{c:"dp",k:"Tamiflu",t:"Thuốc kháng virus cúm (oseltamivir), tổng hợp từ (+)-đietyl tartrat qua chuỗi bảo vệ xetal – imin Ellman – phản ứng aza-Henry – cộng Michael & đóng vòng HWE (bài 9 trong tài liệu bạn gửi).",r:[{s:[
+["Tạo xetal vòng","Đietyl tartrat","T1","Et₂C(OMe)₂, p-TsOH, toluene, đun hồi lưu","Bảo vệ hai nhóm –OH liền kề thành vòng 1,3-đioxolan đồng thời đưa sẵn khung 3-pentyl vào phân tử (A1)."],
+["Khử & mở vòng chọn lọc","T1","T2","LiAlH₄, AlCl₃, Et₂O/CH₂Cl₂","Khử hai nhóm este thành –CH₂OH và mở vòng xetal chọn lọc để giữ lại nhánh ete 3-pentyl trên một nguyên tử oxy (A2, C₉H₂₀O₄)."],
+["Cắt oxi hóa điglicol","T2","T3","NaIO₄, THF–H₂O","Cắt chọn lọc liên kết C–C giữa hai nhóm –OH liền kề tạo anđehit A3."],
+["Tạo sulfinyl imin Ellman","T3","T4","(R)-t-BuSONH₂, CuSO₄, CH₂Cl₂","Chuyển anđehit thành imin bất đối A4 để kiểm soát lập thể cho bước cộng kế tiếp."],
+["Phản ứng aza-Henry","T4","T5","MeNO₂, NaOH, vi sóng","Nitrometan cộng vào liên kết đôi C=N của imin tạo dẫn xuất β-nitroamin A5."],
+["Cắt nhóm bảo vệ & axetyl hóa","T5","T6","1) MeOH, HCl; 2) Ac₂O, MeOH","Thủy phân cắt nhóm sulfinyl (t-BuSO) rồi axetyl hóa chọn lọc nhóm amin thành –NHAc trong A6."],
+["Oxi hóa ancol bậc nhất","T6","T7","IBX, EtOAc, MeOH","Oxi hóa êm dịu nhóm –CH₂OH thành nhóm anđehit –CHO (A7) mà không ảnh hưởng nhóm –NHAc hay –NO₂."],
+["Cộng Michael & đóng vòng HWE","T7","T8","α-Photphonoacrylat, DBU, LiCl, MeCN","Nhóm CH–NO₂ cộng Michael vào photphonat rồi phản ứng HWE nội phân tử khép vòng xiclohexen mang nhóm –CO₂Et (A8)."],
+["Cộng Michael với thiol","T8","T9","tolSH, Cs₂CO₃, EtOH","Cộng p-tolylthiol vào nối đôi liên hợp để tạo chất trung gian A9 giúp kiểm soát cấu hình lập thể của phân tử."],
+["Khử nhóm nitro & tách thiol","T9","Tamiflu","1) Zn, TMSCl, EtOH, 70°C; 2) K₂CO₃","Khử –NO₂ thành –NH₂ rồi xử lý bazơ để tách tolSH, tái tạo nối đôi liên hợp và thu sản phẩm đích Tamiflu (oseltamivir)."]]}]},
+{c:"dp",k:"Lidocain",t:"Thuốc gây tê tại chỗ (và chống loạn nhịp tim), tổng hợp từ m-xylen qua 4 bước. Điểm đặc biệt là hai nhóm –CH₃ vị trí ortho cản trở không gian quanh liên kết amit, giúp thuốc bền trước enzym thủy phân và kéo dài tác dụng.",r:[{s:[
+["Nitro hóa","LX0","LX1","HNO₃ / H₂SO₄ đặc","Nhóm –CH₃ định hướng ortho và para; thu đồng phân 2-nitro nằm giữa hai nhóm metyl để xây dựng khung 2,6-đimetylanilin (trong công nghiệp thường đi thẳng từ 2,6-đimetylanilin thương mại)."],
+["Khử nhóm nitro","LX1","LX2","H₂, Pd/C hoặc Fe / HCl","Chuyển nhóm –NO₂ thành –NH₂ tạo 2,6-đimetylanilin có tính nucleophin tốt."],
+["Axyl hóa chọn lọc","LX2","LX3","ClCH₂COCl, NaOAc","Nhóm –NH₂ tấn công chọn lọc vào cacbonyl –COCl (phản ứng nhanh hơn thế Sₙ2 ở –CH₂Cl), tạo α-cloaxetamit mà giữ nguyên đầu clo cho bước cuối."],
+["Thế nucleophin Sₙ2","LX3","Lidocain","Et₂NH dư","Đietylamin thế nguyên tử Cl⁻ tạo amin bậc 3. Dùng amin dư để trung hòa HCl sinh ra và hoàn tất tổng hợp Lidocain."]]}]}
+];
+const M={
+"Toluen":[0,"C"],
+"p-Nitrotoluen":["N⁺(=O)O⁻","C"],
+"Axit p-nitrobenzoic":["N⁺(=O)O⁻","C(=O)OH"],
+"Axit p-aminobenzoic":["NH₂","C(=O)OH"],
+"Benzocain":["NH₂","C(=O)OCC"],
+"Phenol":["OH",0],
+"p-Nitrophenol":["OH","N⁺(=O)O⁻"],
+"p-Aminophenol":["OH","NH₂"],
+"Paracetamol":["OH","N(H)C(=O)C"],
+"Isobutylbenzen":["CC(C)C",0],
+"4-Isobutylaxetophenon":["CC(C)C","C(=O)C"],
+"Este epoxit":["CC(C)C","EP"],
+"Anđehit":["CC(C)C","C(C)C=O"],
+"Oxim":["CC(C)C","C(C)C=NOH"],
+"Nitrin":["CC(C)C","C(C)C#N"],
+"Ibuprofen":["CC(C)C","C(C)C(=O)OH"],
+"1-(4-Isobutylphenyl)etanol":["CC(C)C","C(OH)C"],
+"Ancol":["CC(C)C","C(OH)C"],
+"Anisol":["OC",0],
+"4-Metoxipropiophenon":["OC","C(=O)CC"],
+"Ancol benzylic":["OC","C(OH)CC"],
+"Anethol":["OC","C=CC"],
+"4-Hiđroxibenzanđehit":["OH","C=O"],
+"Xeton liên hợp":["OH","C=CC(=O)C"],
+"Raspberry ketone":["OH","CCC(=O)C"]
+};
+D.push(
+{c:"tn",k:"Anethol",t:"Thành phần chính của tinh dầu hồi và tiểu hồi, tổng hợp từ anisol qua 3 bước. Phân tích ngược: anken ← ancol ← xeton ← anisol.",r:[{s:[
+["Axyl hóa Friedel–Crafts","Anisol","4-Metoxipropiophenon","CH₃CH₂COCl, AlCl₃","Nhóm –OCH₃ định hướng ortho và para. Sản phẩm chính là đồng phân para vì ít bị cản trở không gian."],
+["Khử nhóm cacbonyl","4-Metoxipropiophenon","Ancol benzylic","NaBH₄, ancol","NaBH₄ khử xeton thành ancol mà không làm hỏng vòng thơm."],
+["Tách nước","Ancol benzylic","Anethol","H₂SO₄ hoặc H₃PO₄, đun nóng","Ancol benzylic dễ tách nước tạo anken liên hợp với vòng thơm. Liên hợp làm sản phẩm bền hơn và dạng trans chiếm ưu thế."]]}]},
+{c:"tn",k:"Raspberry ketone",t:"Hương liệu của quả mâm xôi, tổng hợp từ 4-hiđroxibenzanđehit qua 2 bước. Phân tích ngược: xeton no ← xeton liên hợp ← anđehit thơm + axeton.",r:[{s:[
+["Ngưng tụ aldol (Claisen–Schmidt)","4-Hiđroxibenzanđehit","Xeton liên hợp","Axeton, NaOH loãng","Anđehit thơm không có H ở vị trí α nên chỉ đóng vai trò nhận. Axeton tạo enolat tấn công, rồi tách nước thành xeton liên hợp."],
+["Hiđro hóa chọn lọc","Xeton liên hợp","Raspberry ketone","H₂, Pd/C","Trong điều kiện êm dịu, nối đôi C=C bị hiđro hóa trước nhóm C=O và vòng thơm."]]}]},
+{c:"tn",k:"Platynecin",t:"Ankaloit hai vòng piroliziđin (necines) tổng hợp từ etyl 4-iođobutanoat qua chuỗi đóng vòng Claisen – tạo enamin – cộng Michael – Dieckmann (theo bài 7 trong tài liệu bạn gửi).",r:[{s:[
+["Thế nucleophin Sₙ2","Etyl 4-iođobutanoat","A1","Bn₂NH","Đibenzylamin thế nguyên tử I⁻ để tạo amin bậc ba A1 có nhóm bảo vệ benzyl (Bn) dễ gỡ ở bước sau."],
+["Ngưng tụ Claisen chéo","A1","A2","(CO₂Et)₂, EtONa","Enolat ở vị trí α cạnh nhóm este của A1 tấn công dietyl oxalat, nối thêm khung α-xetoeste tạo A2."],
+["Khử nhóm bảo vệ benzyl","A2","A2-NH₂","H₂, Pd/C","Hiđro hóa cắt hai nhóm –Bn trên nitơ để giải phóng amin bậc nhất tự do."],
+["Đóng vòng tạo enamin","A2-NH₂","Enamin vòng","Đóng vòng nội phân tử","Nhóm –NH₂ tự tấn công nhóm xeton nội phân tử và tách nước tạo vòng pirolin (enamin liên hợp) bền."],
+["Hiđro hóa nối đôi","Enamin vòng","A3","H₂, Pd/C","Khử nối đôi C=C trong vòng để thu đietyl piroliđin-2,3-đicacboxylat (A3, C₁₀H₁₇NO₄)."],
+["Cộng Michael (aza-Michael)","A3","A4","CH₂=CH–CO₂Et","Nguyên tử N của piroliđin đóng vai trò nucleophin cộng vào nối đôi hoạt hóa của etyl acrylat, gắn thêm nhánh 3 cacbon chuẩn bị khép vòng thứ hai."],
+["Ngưng tụ Dieckmann","A4","A5","EtONa","Đóng vòng Claisen nội phân tử giữa nhánh –CH₂CH₂CO₂Et và nhóm este ở C2 để dựng khung hai vòng piroliziđin (A5)."],
+["Thủy phân & decacboxyl hóa","A5","A6","H₃O⁺, Δ","Thủy phân nhóm β-xetoeste rồi đun nóng để tách CO₂, thu xetoeste đơn giản hơn A6."],
+["Khử chọn lọc","A6","A7","KBH₄","Trong sơ đồ bài tập, nhóm este ở A6 được chuyển thành nhóm anđehit –CHO của A7 (C₈H₁₁NO₂)."],
+["Khử hoàn toàn","A7","Platynecin","LiAlH₄","LiAlH₄ khử cả nhóm xeton C=O thành ancol bậc hai –OH và nhóm –CHO thành –CH₂OH để thu sản phẩm đích Platynecin."]]}]}
+,
+{c:"tn",k:"Laurenene",t:"Hợp chất tự nhiên khung 4 vòng [5.5.5.7]fenestrane hiếm gặp, xây dựng tuần tự từ 1 vòng 5 cạnh → 2 vòng → 3 vòng (triquinane) → 4 vòng (bài 11 trong tài liệu bạn gửi).",r:[{s:[
+["Cộng Michael","U0","U1","Grignard 1,3-đioxan, CuBr·Me₂S, THF","Cộng liên hợp 1,4 vào enon vòng 5 cạnh để đưa nhánh mang nhóm anđehit đã bảo vệ (1,3-đioxan) vào vị trí β (A1)."],
+["Ngưng tụ aldol nội phân tử","U1","U2","HCl, acetone, H₂O","Thủy phân mở vòng 1,3-đioxan giải phóng anđehit rồi ngưng tụ aldol khép vòng 5 cạnh thứ hai (A2, C₁₀H₁₆O₂)."],
+["Tách nước tạo enon","U2","U3","1) MsCl, Et₃N; 2) DBU","Mesyl hóa nhóm –OH rồi tách loại bằng bazơ mạnh DBU thu enon hai vòng A3."],
+["Cộng MeLi & chuyển vị PCC","U3","U4","1) MeLi, Et₂O; 2) PCC","MeLi cộng 1,2 vào xeton tạo ancol allylic bậc 3; PCC oxi hóa kèm chuyển vị allylic cho enon hai vòng mới A4 (C₁₁H₁₆O)."],
+["Cộng Michael lần 2","U4","U5","Grignard 1,3-đioxan, CuBr·Me₂S, THF","Tiếp tục cộng 1,4 đưa nhánh thứ hai mang nhóm bảo vệ 1,3-đioxan vào khung hai vòng (A5)."],
+["Ngưng tụ aldol lần 2","U5","U6","HCl, THF, H₂O","Giải phóng anđehit và đóng vòng 5 cạnh thứ ba, tạo lõi 3 vòng triquinane A6."],
+["Tạo thiocacbonat","U6","U7","p-MeC₆H₄OC(=S)Cl, pyridine, THF","Chuyển nhóm –OH của A6 thành dẫn xuất thiocacbonat A7 chuẩn bị tách nhiệt. (Lưu ý: ảnh đề in C₁₅H₂₁O₂S, công thức thực của thiocacbonat p-tolyl lớn hơn do mang vòng thơm.)"],
+["Tách loại Chugaev","U7","U7b","200°C","Nhiệt phân tách syn để tạo liên kết đôi nội vòng ổn định trên khung 3 vòng."],
+["Tạo xianohiđrin TMS","U7b","U8","TMSCN, ZnI₂, PhH","Cộng TMSCN vào nhóm xeton tạo xianohiđrin A8 (C₁₈H₂₉NOSi)."],
+["Tách nước tạo nitrin liên hợp","U8","U9","DBU, POCl₃, pyridine","Tách loại tạo hệ nitrin α,β-không no A9 (C₁₅H₁₉N)."],
+["Khử chọn lọc nối đôi","U9","U10","Mg, EtOH","Khử êm dịu nối đôi liên hợp với –CN mà giữ nguyên nối đôi cô lập trong vòng (A10, C₁₅H₂₁N)."],
+["Ankyl hóa α-nitrin","U10","U11","Br(CH₂)₃OTMS, LDA, HMPA, THF, −78°C","Tạo anion cạnh –CN bằng LDA rồi ankyl hóa nối thêm nhánh 3 cacbon mang nhóm OTMS (A11)."],
+["Khử nitrin thành anđehit","U11","U12","i-Bu₂AlH (DIBAL-H), PhH","DIBAL-H khử chọn lọc –CN thành anđehit –CHO (A12)."],
+["Khử Wolff–Kishner","U12","U13","K₂CO₃, NH₂NH₂, (CH₂OH)₂, 260°C","Khử hoàn toàn nhóm –CHO thành –CH₃ đồng thời giải phóng ancol bậc nhất –OH (A13)."],
+["Hiđrobo hóa – oxi hóa","U13","U14","1) BH₃·Me₂S; 2) H₂O₂, NaOH, THF","Chuyển nối đôi cô lập thành ancol thứ hai, thu điole A14."],
+["Oxi hóa Swern","U14","U15","(COCl)₂, DMSO, Et₃N","Oxi hóa chọn lọc cả hai nhóm –OH thành đixeton–anđehit A15 chuẩn bị khép vòng cuối."],
+["Ngưng tụ Claisen–Schmidt","U15","Laurenene","TsOH, PhH, Δ","Đóng vòng 7 cạnh nội phân tử trong axit để hoàn thành bộ khung 4 vòng [5.5.5.7]fenestrane đặc trưng của Laurenene."]]}]},
+{c:"tn",k:"Byssochlamic acid",t:"Hợp chất tự nhiên nhóm nonadride (bài 6 trong tài liệu bạn gửi), tổng hợp hội tụ gồm 3 phần: Nhánh A (điaxit xiclobuten A5), Nhánh B (điole xiclopenten B4) và ghép vòng [2+2] thu lồng 4 vòng C2 (C₁₈H₂₄O₄).",r:[
+{h:"Nhánh A: Tổng hợp điaxit xiclobuten (A5)",s:[
+["Cộng vòng [2+2] quang hóa","BA0","BA1","hv, Ph₂CO, MeCN","Quang cộng vòng [2+2] giữa 1-penten và bromomaleic anhiđrit (dùng benzophenon làm chất cảm quang) dựng vòng 4 cạnh gắn với vòng anhiđrit (A1, C₉H₁₁BrO₃)."],
+["Mở vòng anhiđrit","BA1","BA2","Na₂CO₃(aq), sau đó HCl","Thủy phân kiềm nhẹ mở vòng anhiđrit rồi axit hóa thu điaxit (ảnh đề đánh số A12, C₉H₁₃BrO₄)."],
+["Metyl hóa bằng điazometan","BA2","BA3","CH₂N₂, Et₂O","Chuyển hai nhóm –COOH thành đi-metyl este –CO₂Me êm dịu mà không làm ảnh hưởng nguyên tử brom (A3)."],
+["Tách HBr tạo xiclobuten","BA3","BA4","DBU, CHCl₃","Bazơ mạnh không nucleophin DBU tách HBr tạo liên kết đôi nội vòng xiclobuten (A4, C₁₁H₁₆O₄)."],
+["Thủy phân este","BA4","BA5","LiOH, THF–H₂O","Thủy phân hai nhóm este thu mảnh điaxit xiclobuten A5 (C₉H₁₂O₄) sẵn sàng ghép với nhánh B."]]},
+{h:"Nhánh B: Tổng hợp điole xiclopenten (B4)",s:[
+["Cacboximetyl hóa","BB0","BB1","NaH, Me₂CO₃, PhH","Tạo enolat của 4-etylxiclohexanon rồi phản ứng với đimetyl cacbonat thu β-xetoeste B1."],
+["Đibrom hóa vị trí α","BB1","BB2","Br₂, Et₂O","Brom hóa cả hai vị trí α cạnh nhóm cacbonyl tạo dẫn xuất đibrom B2 (C₁₀H₁₄Br₂O₃)."],
+["Chuyển vị Favorskii","BB2","BB3","MeONa, MeOH","Thu hẹp vòng 6 cạnh thành vòng 5 cạnh xiclopenten đicacboxylat B3 (C₁₁H₁₆O₄) qua trung gian xiclopropanon."],
+["Khử đi-este thành điole","BB3","BB4","DIBAL-H, hexane–THF, −78°C","Khử hai nhóm –CO₂Me thành hai nhóm ancol bậc nhất –CH₂OH mà giữ nguyên nối đôi vòng 5 cạnh (B4, C₉H₁₆O₂)."]]},
+{h:"Ghép mảnh & quang cộng vòng (C1 → C2)",s:[
+["Ester hóa Steglich","BA5","BC1","B4, DCC, DMAP, CHCl₃, Δ","Ghép điaxit A5 với điole B4 tạo đilacton vòng lớn 10 cạnh C1 (C₁₈H₂₄O₄) chứa hai nối đôi đối diện nhau."],
+["Cộng vòng [2+2] nội phân tử","BC1","BC2","hv, CH₂Cl₂","Chiếu sáng kích hoạt phản ứng quang cộng vòng [2+2] nội phân tử giữa hai nối đôi để khép khung lồng C2 (C₁₈H₂₄O₄) — tiền chất trực tiếp mở vòng tiếp sang Byssochlamic acid ở trang sau."]]}]});
+const fx=t=>t.replace(/[₀-₉]+/g,m=>"<sub>"+[...m].map(c=>c.charCodeAt(0)-8320).join("")+"</sub>").replace(/⁺/g,"<sup>+</sup>").replace(/⁻/g,"<sup>−</sup>");
+const sv=t=>t.replace(/[₀-₉]+/g,m=>'<tspan dy="3" font-size="9">'+[...m].map(c=>c.charCodeAt(0)-8320).join("")+'</tspan><tspan dy="-3">\u200b</tspan>');
+const N={
+"Ancol benzylic":"1-(4-Metoxiphenyl)propan-1-ol",
+"Xeton liên hợp":"4-(4-Hiđroxiphenyl)but-3-en-2-on",
+"Ancol":"1-(4-Isobutylphenyl)etanol",
+"Anđehit":"2-(4-Isobutylphenyl)propanal",
+"Nitrin":"2-(4-Isobutylphenyl)propannitrin",
+"Oxim":"Oxim của anđehit",
+"A1":"A1 (Bn₂N–(CH₂)₃–CO₂Et)",
+"A2":"A2 (α-Xetođieste)",
+"A2-NH₂":"Amin tự do",
+"Enamin vòng":"Enamin vòng 5 cạnh",
+"A3":"A3 (Đietyl piroliđin-2,3-đicacboxylat)",
+"A4":"A4 (Sản phẩm cộng Michael)",
+"A5":"A5 (Piroliziđinon đieste)",
+"A6":"A6 (Piroliziđinon monoeste)",
+"A7":"A7 (Anđehit piroliziđinon)",
+"Đietyl tartrat":"(+)-Đietyl tartrat",
+"T1":"A1 (Xetal vòng 1,3-đioxolan)",
+"T2":"A2 (Triol mang ete 3-pentyl)",
+"T3":"A3 (Anđehit cắt NaIO₄)",
+"T4":"A4 (Imin bất đối Ellman)",
+"T5":"A5 (Sản phẩm aza-Henry)",
+"T6":"A6 (Dẫn xuất AcHN–NO₂)",
+"T7":"A7 (Anđehit tiền chất vòng hóa)",
+"T8":"A8 (Xiclohexen sau HWE)",
+"T9":"A9 (Sản phẩm cộng tolSH)",
+"U0":"4,4-Đimetylxiclopent-2-en-1-on",
+"U1":"A1 (Sau cộng Michael)",
+"U2":"A2 (Sau cộng aldol)",
+"U3":"A3 (Enon 2 vòng)",
+"U4":"A4 (Enon sau MeLi/PCC)",
+"U5":"A5 (Sau cộng Michael lần 2)",
+"U6":"A6 (Lõi 3 vòng triquinane)",
+"U7":"A7 (Thiocacbonat p-tolyl)",
+"U7b":"Trung gian sau Chugaev",
+"U8":"A8 (Xianohiđrin TMS)",
+"U9":"A9 (Nitrin liên hợp)",
+"U10":"A10 (Nitrin sau khử Mg/EtOH)",
+"U11":"A11 (Sau ankyl hóa)",
+"U12":"A12 (Anđehit sau DIBAL-H)",
+"U13":"A13 (Sau khử Wolff–Kishner)",
+"U14":"A14 (Điole sau hiđrobo hóa)",
+"U15":"A15 (Đicacbonyl sau Swern)",
+"BA0":"1-Penten + Bromomaleic anhiđrit",
+"BA1":"A1 (Sau [2+2] quang hóa)",
+"BA2":"A12 (Điaxit mở vòng)",
+"BA3":"A3 (Đimetyl este)",
+"BA4":"A4 (Xiclobuten đieste)",
+"BA5":"A5 (Điaxit xiclobuten)",
+"BB0":"4-Etylxiclohexanon",
+"BB1":"B1 (β-Xetoeste)",
+"BB2":"B2 (Dẫn xuất α,α'-đibrom)",
+"BB3":"B3 (Xiclopenten sau Favorskii)",
+"BB4":"B4 (Điole xiclopenten)",
+"BC1":"C1 (Đilacton vòng lớn)",
+"BC2":"C2 (Khung lồng sau [2+2])",
+"LX0":"m-Xylen (1,3-Đimetylbenzen)",
+"LX1":"2-Nitro-1,3-đimetylbenzen",
+"LX2":"2,6-Đimetylanilin",
+"LX3":"2-Clo-N-(2,6-đimetylphenyl)axetamit"
+};
+const P={
+"Toluen":"C₇H₈","p-Nitrotoluen":"C₇H₇NO₂","Axit p-nitrobenzoic":"C₇H₅NO₄","Axit p-aminobenzoic":"C₇H₇NO₂","Benzocain":"C₉H₁₁NO₂",
+"Phenol":"C₆H₆O","p-Nitrophenol":"C₆H₅NO₃","p-Aminophenol":"C₆H₇NO","Paracetamol":"C₈H₉NO₂",
+"Isobutylbenzen":"C₁₀H₁₄","4-Isobutylaxetophenon":"C₁₂H₁₆O","Este epoxit":"C₁₆H₂₂O₃","Anđehit":"C₁₃H₁₈O","Oxim":"C₁₃H₁₉NO","Nitrin":"C₁₃H₁₇N","Ibuprofen":"C₁₃H₁₈O₂","1-(4-Isobutylphenyl)etanol":"C₁₂H₁₈O","Ancol":"C₁₂H₁₈O",
+"Anisol":"C₇H₈O","4-Metoxipropiophenon":"C₁₀H₁₂O₂","Ancol benzylic":"C₁₀H₁₄O₂","Anethol":"C₁₀H₁₂O",
+"4-Hiđroxibenzanđehit":"C₇H₆O₂","Xeton liên hợp":"C₁₀H₁₀O₂","Raspberry ketone":"C₁₀H₁₂O₂",
+"Etyl 4-iođobutanoat":"C₆H₁₁IO₂","A1":"C₂₀H₂₅NO₂","A2":"C₂₄H₂₉NO₅","A2-NH₂":"C₁₀H₁₇NO₅","Enamin vòng":"C₁₀H₁₅NO₄","A3":"C₁₀H₁₇NO₄","A4":"C₁₅H₂₅NO₆","A5":"C₁₃H₁₉NO₅","A6":"C₁₀H₁₅NO₃","A7":"C₈H₁₁NO₂","Platynecin":"C₈H₁₅NO₂",
+"Đietyl tartrat":"C₈H₁₄O₆","T1":"C₁₃H₂₂O₆","T2":"C₉H₂₀O₄","T3":"C₈H₁₆O₃","T4":"C₁₂H₂₅NO₃S","T5":"C₁₃H₂₈N₂O₅S","T6":"C₁₁H₂₂N₂O₅","T7":"C₁₁H₂₀N₂O₅","T8":"C₁₆H₂₆N₂O₆","T9":"C₂₃H₃₄N₂O₆S","Tamiflu":"C₁₆H₂₈N₂O₄",
+"U0":"C₇H₁₀O","U1":"C₁₃H₂₀O₃","U2":"C₁₀H₁₆O₂","U3":"C₁₀H₁₄O","U4":"C₁₁H₁₆O","U5":"C₁₇H₂₆O₃","U6":"C₁₄H₂₀O₂","U7":"C₁₅H₂₁O₂S*","U7b":"C₁₄H₁₈O","U8":"C₁₈H₂₉NOSi","U9":"C₁₅H₁₉N","U10":"C₁₅H₂₁N","U11":"C₂₁H₃₅NOSi","U12":"C₂₁H₃₆O₂Si","U13":"C₁₈H₃₀O","U14":"C₁₈H₃₂O₂","U15":"C₁₈H₂₈O₂","Laurenene":"C₂₀H₃₀O*",
+"BA0":"C₉H₁₁BrO₃*","BA1":"C₉H₁₁BrO₃","BA2":"C₉H₁₃BrO₄","BA3":"C₁₁H₁₇BrO₄","BA4":"C₁₁H₁₆O₄","BA5":"C₉H₁₂O₄","BB0":"C₈H₁₄O","BB1":"C₁₀H₁₆O₃","BB2":"C₁₀H₁₄Br₂O₃","BB3":"C₁₁H₁₆O₄","BB4":"C₉H₁₆O₂","BC1":"C₁₈H₂₄O₄","BC2":"C₁₈H₂₄O₄",
+"LX0":"C₈H₁₀","LX1":"C₈H₉NO₂","LX2":"C₈H₁₁N","LX3":"C₁₀H₁₂ClNO","Lidocain":"C₁₄H₂₂N₂O"
+};
+const CUSTOM_SVG={
+"Etyl 4-iođobutanoat":'<svg viewBox="0 0 162 96" style="width:162px;max-width:100%;height:auto" role="img" aria-label="Etyl 4-iođobutanoat"><g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><path d="M22 58 L38 44 L58 56 L78 44 L94 52"/></g><text x="19" y="62" text-anchor="end">I</text><text x="96" y="55">CO'+sv("₂")+'Et</text></svg>',
+"A1":'<svg viewBox="-10 0 186 96" style="width:186px;max-width:100%;height:auto" role="img" aria-label="A1"><g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><path d="M40 58 L56 44 L76 56 L96 44 L112 52"/></g><text x="37" y="62" text-anchor="end">Bn'+sv("₂")+'N</text><text x="114" y="55">CO'+sv("₂")+'Et</text></svg>',
+"A2":'<svg viewBox="-12 0 194 110" style="width:194px;max-width:100%;height:auto" role="img" aria-label="A2"><g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><path d="M40 76 L56 62 L76 74 L94 60 L114 68"/><path d="M76 74 L76 50 L96 38 L112 46"/><path d="M94 38 L94 22"/><path d="M98 38 L98 22"/></g><text x="37" y="80" text-anchor="end">Bn'+sv("₂")+'N</text><text x="72" y="48" text-anchor="end">EtO'+sv("₂")+'C</text><text x="96" y="18" text-anchor="middle">O</text><text x="115" y="71">CO'+sv("₂")+'Et</text></svg>',
+"A2-NH₂":'<svg viewBox="-12 0 194 110" style="width:194px;max-width:100%;height:auto" role="img" aria-label="Amin tự do"><g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><path d="M40 76 L56 62 L76 74 L94 60 L114 68"/><path d="M76 74 L76 50 L96 38 L112 46"/><path d="M94 38 L94 22"/><path d="M98 38 L98 22"/></g><text x="37" y="80" text-anchor="end">H'+sv("₂")+'N</text><text x="72" y="48" text-anchor="end">EtO'+sv("₂")+'C</text><text x="96" y="18" text-anchor="middle">O</text><text x="115" y="71">CO'+sv("₂")+'Et</text></svg>',
+"Enamin vòng":'<svg viewBox="-22 0 174 106" style="width:174px;max-width:100%;height:auto" role="img" aria-label="Enamin vòng"><g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><path d="M62 72 L52 50 L74 34 L96 50 L86 72 Z"/><path d="M57 51 L74 39"/><path d="M52 50 L36 42"/><path d="M74 34 L74 20"/></g><text x="74" y="86" text-anchor="middle">NH</text><text x="34" y="45" text-anchor="end">EtO'+sv("₂")+'C</text><text x="74" y="16" text-anchor="middle">CO'+sv("₂")+'Et</text></svg>',
+"A3":'<svg viewBox="-22 0 174 106" style="width:174px;max-width:100%;height:auto" role="img" aria-label="A3"><g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><path d="M62 72 L52 50 L74 34 L96 50 L86 72 Z"/><path d="M52 50 L36 42"/><path d="M74 34 L74 20"/></g><text x="74" y="86" text-anchor="middle">NH</text><text x="34" y="45" text-anchor="end">EtO'+sv("₂")+'C</text><text x="74" y="16" text-anchor="middle">CO'+sv("₂")+'Et</text></svg>',
+"A4":'<svg viewBox="-12 0 184 114" style="width:184px;max-width:100%;height:auto" role="img" aria-label="A4"><g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><path d="M76 68 L66 46 L88 30 L110 46 L100 68 Z"/><path d="M66 46 L50 38"/><path d="M88 30 L88 18"/><path d="M88 80 L68 92 L48 80"/></g><text x="88" y="82" text-anchor="middle">N</text><text x="48" y="41" text-anchor="end">EtO'+sv("₂")+'C</text><text x="88" y="14" text-anchor="middle">CO'+sv("₂")+'Et</text><text x="45" y="84" text-anchor="end">EtO'+sv("₂")+'C</text></svg>',
+"A5":'<svg viewBox="-28 0 196 108" style="width:196px;max-width:100%;height:auto" role="img" aria-label="A5"><g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><path d="M78 44 L78 72 L50 68 L44 44 L64 30 Z"/><path d="M78 44 L104 42 L114 66 L96 80 L78 72"/><path d="M62 30 L62 16"/><path d="M66 30 L66 16"/><path d="M78 44 L88 28"/><path d="M44 44 L30 38"/></g><text x="78" y="86" text-anchor="middle">N</text><text x="64" y="12" text-anchor="middle">O</text><text x="90" y="25">CO'+sv("₂")+'Et</text><text x="27" y="41" text-anchor="end">CO'+sv("₂")+'Et</text></svg>',
+"A6":'<svg viewBox="0 0 176 108" style="width:176px;max-width:100%;height:auto" role="img" aria-label="A6"><g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><path d="M72 46 L72 72 L46 68 L40 46 L60 32 Z"/><path d="M72 46 L96 44 L106 66 L90 80 L72 72"/><path d="M58 32 L58 18"/><path d="M62 32 L62 18"/><path d="M72 46 L80 30"/><path d="M96 44 L108 32"/></g><text x="72" y="86" text-anchor="middle">N</text><text x="60" y="14" text-anchor="middle">O</text><text x="82" y="28">H</text><text x="110" y="34">CO'+sv("₂")+'Et</text></svg>',
+"A7":'<svg viewBox="0 0 164 108" style="width:164px;max-width:100%;height:auto" role="img" aria-label="A7"><g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><path d="M72 46 L72 72 L46 68 L40 46 L60 32 Z"/><path d="M72 46 L96 44 L106 66 L90 80 L72 72"/><path d="M58 32 L58 18"/><path d="M62 32 L62 18"/><path d="M72 46 L80 30"/><path d="M96 44 L108 32"/></g><text x="72" y="86" text-anchor="middle">N</text><text x="60" y="14" text-anchor="middle">O</text><text x="82" y="28">H</text><text x="110" y="34">CHO</text></svg>',
+"Platynecin":'<svg viewBox="0 0 166 108" style="width:166px;max-width:100%;height:auto" role="img" aria-label="Platynecin"><g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><path d="M72 46 L72 72 L46 68 L40 46 L60 32 Z"/><path d="M72 46 L96 44 L106 66 L90 80 L72 72"/><path d="M60 32 L46 22"/><path d="M72 46 L80 30"/><path d="M96 44 L112 34 L128 44"/></g><text x="72" y="86" text-anchor="middle">N</text><text x="43" y="22" text-anchor="end">HO</text><text x="82" y="28">H</text><text x="131" y="48">OH</text></svg>',
+"Đietyl tartrat":'<svg viewBox="-4 0 172 106" style="width:172px;max-width:100%;height:auto" role="img" aria-label="Đietyl tartrat"><g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M58 58 L76 46 L98 62 L116 50"/><polygon points="76.0,46.0 78.7,26.0 73.3,26.0" fill="currentColor" stroke="none"/><path d="M99.0 66.0 L97.0 66.0"/><path d="M99.4 70.0 L96.6 70.0"/><path d="M99.8 74.0 L96.2 74.0"/><path d="M100.1 78.0 L95.9 78.0"/><path d="M100.5 82.0 L95.5 82.0"/></g><text x="54" y="61" text-anchor="end">EtOOC</text><text x="119" y="53">COOEt</text><text x="76" y="21" text-anchor="middle">OH</text><text x="98" y="94" text-anchor="middle">OH</text></svg>',
+"T1":'<svg viewBox="-8 0 172 108" style="width:172px;max-width:100%;height:auto" role="img" aria-label="A1"><g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M56 32 L78 44 L78 72 L56 84"/><polygon points="78.0,44.0 95.3,52.2 96.7,47.8" fill="currentColor" stroke="none"/><path d="M82.2 69.6 L82.8 71.4"/><path d="M86.6 67.7 L87.4 70.3"/><path d="M90.9 65.8 L92.1 69.2"/><path d="M95.3 63.9 L96.7 68.1"/><path d="M108 53 L120 58 L108 63"/><path d="M120 58 L134 44 L149 52"/><path d="M120 58 L134 72 L149 64"/></g><text x="52" y="34" text-anchor="end">EtOOC</text><text x="52" y="88" text-anchor="end">EtOOC</text><text x="102" y="51" text-anchor="middle">O</text><text x="102" y="70" text-anchor="middle">O</text></svg>',
+"T2":'<svg viewBox="-8 0 182 118" style="width:182px;max-width:100%;height:auto" role="img" aria-label="A2"><g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M56 76 L76 62 L98 76 L118 62"/><path d="M75.0 57.5 L77.0 57.5"/><path d="M74.6 53.0 L77.4 53.0"/><path d="M74.1 48.5 L77.9 48.5"/><path d="M73.7 44.0 L78.3 44.0"/><path d="M76 36 L76 20 L61 12 L47 20"/><path d="M76 20 L91 12 L105 20"/><polygon points="98.0,76.0 95.3,94.0 100.7,94.0" fill="currentColor" stroke="none"/></g><text x="52" y="80" text-anchor="end">HOH₂C</text><text x="121" y="65">CH₂OH</text><text x="76" y="42" text-anchor="middle">O</text><text x="98" y="106" text-anchor="middle">OH</text></svg>',
+"T3":'<svg viewBox="-8 0 166 108" style="width:166px;max-width:100%;height:auto" role="img" aria-label="A3"><g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M58 76 L80 62 L102 76"/><path d="M79.0 57.5 L81.0 57.5"/><path d="M78.6 53.0 L81.4 53.0"/><path d="M78.1 48.5 L81.9 48.5"/><path d="M77.7 44.0 L82.3 44.0"/><path d="M80 36 L80 20 L65 12 L51 20"/><path d="M80 20 L95 12 L109 20"/></g><text x="54" y="80" text-anchor="end">HOH₂C</text><text x="105" y="80">CHO</text><text x="80" y="42" text-anchor="middle">O</text></svg>',
+"T4":'<svg viewBox="16 0 172 144" style="width:172px;max-width:100%;height:auto" role="img" aria-label="A4"><g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M58 64 L78 52 L100 66"/><path d="M77.0 48.0 L79.0 48.0"/><path d="M76.6 44.0 L79.4 44.0"/><path d="M76.2 40.0 L79.8 40.0"/><path d="M75.8 36.0 L80.2 36.0"/><path d="M78 28 L78 12 L63 4 L49 12"/><path d="M78 12 L93 4 L107 12"/><path d="M100 66 L100 84"/><path d="M96 68 L96 82"/><path d="M106 94 L118 102"/><path d="M126 104 L140 96"/><path d="M128 108 L142 100"/><path d="M120 114 L120 126"/><path d="M120 126 L106 130"/><path d="M120 126 L132 132"/><path d="M120 126 L114 136"/></g><text x="54" y="67" text-anchor="end">HO</text><text x="78" y="34" text-anchor="middle">O</text><text x="100" y="94" text-anchor="middle">N</text><text x="122" y="110" text-anchor="middle">S</text><text x="145" y="98">O</text></svg>',
+"T5":'<svg viewBox="14 0 178 144" style="width:178px;max-width:100%;height:auto" role="img" aria-label="A5"><g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M56 64 L76 52 L98 66 L118 54 L138 66"/><path d="M75.0 48.0 L77.0 48.0"/><path d="M74.6 44.0 L77.4 44.0"/><path d="M74.2 40.0 L77.8 40.0"/><path d="M73.8 36.0 L78.2 36.0"/><path d="M76 28 L76 12 L61 4 L47 12"/><path d="M76 12 L91 4 L105 12"/><path d="M98 66 L92 84"/><path d="M92 94 L92 108"/><path d="M98 112 L112 104"/><path d="M100 116 L114 108"/><path d="M84 118 L70 126"/><path d="M70 126 L58 120"/><path d="M70 126 L64 136"/><path d="M70 126 L78 134"/></g><text x="52" y="67" text-anchor="end">HO</text><text x="76" y="34" text-anchor="middle">O</text><text x="141" y="69">NO₂</text><text x="90" y="93" text-anchor="end">HN</text><text x="92" y="118" text-anchor="middle">S</text><text x="117" y="106">O</text></svg>',
+"T6":'<svg viewBox="10 0 178 114" style="width:178px;max-width:100%;height:auto" role="img" aria-label="A6"><g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M54 68 L74 54 L96 68 L118 54 L138 68"/><path d="M73.0 50.0 L75.0 50.0"/><path d="M72.6 46.0 L75.4 46.0"/><path d="M72.2 42.0 L75.8 42.0"/><path d="M71.8 38.0 L76.2 38.0"/><path d="M74 30 L74 14 L59 6 L45 14"/><path d="M74 14 L89 6 L103 14"/><polygon points="96.0,68.0 93.3,86.0 98.7,86.0" fill="currentColor" stroke="none"/></g><text x="50" y="71" text-anchor="end">HO</text><text x="74" y="36" text-anchor="middle">O</text><text x="141" y="71">NO₂</text><text x="96" y="99" text-anchor="middle">NHAc</text></svg>',
+"T7":'<svg viewBox="10 0 180 114" style="width:180px;max-width:100%;height:auto" role="img" aria-label="A7"><g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M56 68 L76 54 L98 68 L120 54 L140 68"/><path d="M54 68 L44 56"/><path d="M58 66 L48 54"/><path d="M75.0 50.0 L77.0 50.0"/><path d="M74.6 46.0 L77.4 46.0"/><path d="M74.2 42.0 L77.8 42.0"/><path d="M73.8 38.0 L78.2 38.0"/><path d="M76 30 L76 14 L61 6 L47 14"/><path d="M76 14 L91 6 L105 14"/><polygon points="98.0,68.0 95.3,86.0 100.7,86.0" fill="currentColor" stroke="none"/></g><text x="41" y="54" text-anchor="end">O</text><text x="76" y="36" text-anchor="middle">O</text><text x="143" y="71">NO₂</text><text x="98" y="99" text-anchor="middle">NHAc</text></svg>',
+"T8":'<svg viewBox="-6 0 190 140" style="width:190px;max-width:100%;height:auto" role="img" aria-label="A8"><g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M86.0 45.0 L109.4 58.5 L109.4 85.5 L86.0 99.0 L62.6 85.5 L62.6 58.5 Z"/><path d="M86.0 51.0 L104.6 61.7"/><path d="M58.9 57.6 L59.8 55.9"/><path d="M55.4 56.3 L56.8 53.7"/><path d="M52.0 54.9 L53.8 51.6"/><path d="M48.5 53.5 L50.7 49.5"/><path d="M44.617314097820156 41.5 L44.617314097820156 25.5 L29.617314097820156 17.5 L15.617314097820156 25.5"/><path d="M44.617314097820156 25.5 L59.617314097820156 17.5 L73.61731409782016 25.5"/><polygon points="62.6,85.5 45.2,92.1 48.0,96.9" fill="currentColor" stroke="none"/><path d="M109.4 58.5 L125.4 49.5"/><path d="M87.1 103.0 L84.9 103.0"/><path d="M87.6 107.0 L84.4 107.0"/><path d="M88.0 111.0 L84.0 111.0"/><path d="M88.5 115.0 L83.5 115.0"/></g><text x="44.6" y="52.5" text-anchor="middle">O</text><text x="43.6" y="98.5" text-anchor="end">AcHN</text><text x="128.4" y="52.5">CO₂Et</text><text x="86.0" y="127.0" text-anchor="middle">NO₂</text></svg>',
+"T9":'<svg viewBox="-6 0 190 140" style="width:190px;max-width:100%;height:auto" role="img" aria-label="A9"><g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M86.0 45.0 L109.4 58.5 L109.4 85.5 L86.0 99.0 L62.6 85.5 L62.6 58.5 Z"/><polygon points="86.0,45.0 88.8,27.0 83.2,27.0" fill="currentColor" stroke="none"/><path d="M58.9 57.6 L59.8 55.9"/><path d="M55.4 56.3 L56.8 53.7"/><path d="M52.0 54.9 L53.8 51.6"/><path d="M48.5 53.5 L50.7 49.5"/><path d="M44.617314097820156 41.5 L44.617314097820156 25.5 L29.617314097820156 17.5 L15.617314097820156 25.5"/><path d="M44.617314097820156 25.5 L59.617314097820156 17.5 L73.61731409782016 25.5"/><polygon points="62.6,85.5 45.2,92.1 48.0,96.9" fill="currentColor" stroke="none"/><path d="M109.4 58.5 L125.4 49.5"/><path d="M87.1 103.0 L84.9 103.0"/><path d="M87.6 107.0 L84.4 107.0"/><path d="M88.0 111.0 L84.0 111.0"/><path d="M88.5 115.0 L83.5 115.0"/></g><text x="44.6" y="52.5" text-anchor="middle">O</text><text x="43.6" y="98.5" text-anchor="end">AcHN</text><text x="128.4" y="52.5">CO₂Et</text><text x="86.0" y="127.0" text-anchor="middle">NO₂</text><text x="86.0" y="22.0" text-anchor="middle">STol</text></svg>',
+"Tamiflu":'<svg viewBox="-6 0 190 140" style="width:190px;max-width:100%;height:auto" role="img" aria-label="Tamiflu"><g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M86.0 45.0 L109.4 58.5 L109.4 85.5 L86.0 99.0 L62.6 85.5 L62.6 58.5 Z"/><path d="M86.0 51.0 L104.6 61.7"/><path d="M58.9 57.6 L59.8 55.9"/><path d="M55.4 56.3 L56.8 53.7"/><path d="M52.0 54.9 L53.8 51.6"/><path d="M48.5 53.5 L50.7 49.5"/><path d="M44.617314097820156 41.5 L44.617314097820156 25.5 L29.617314097820156 17.5 L15.617314097820156 25.5"/><path d="M44.617314097820156 25.5 L59.617314097820156 17.5 L73.61731409782016 25.5"/><polygon points="62.6,85.5 45.2,92.1 48.0,96.9" fill="currentColor" stroke="none"/><path d="M109.4 58.5 L125.4 49.5"/><path d="M87.1 103.0 L84.9 103.0"/><path d="M87.6 107.0 L84.4 107.0"/><path d="M88.0 111.0 L84.0 111.0"/><path d="M88.5 115.0 L83.5 115.0"/></g><text x="44.6" y="52.5" text-anchor="middle">O</text><text x="43.6" y="98.5" text-anchor="end">AcHN</text><text x="128.4" y="52.5">CO₂Et</text><text x="86.0" y="127.0" text-anchor="middle">NH₂</text></svg>',
+"U0":'<svg viewBox="8 0 158 114" style="width:158px;max-width:100%;height:auto" role="img" aria-label="4,4-Đimetylxiclopent-2-en-1-on"><g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M64 68 L74 46 L99 50 L102 76 L79 86 Z"/><path d="M69 66 L77 50"/><path d="M74 46 L65 34"/><path d="M74 46 L84 34"/><path d="M102 76 L115 84"/><path d="M100 80 L113 88"/></g><text x="63" y="31" text-anchor="end">Me</text><text x="86" y="31">Me</text><text x="118" y="90">O</text></svg>',
+"U1":'<svg viewBox="-12 0 178 124" style="width:178px;max-width:100%;height:auto" role="img" aria-label="A1"><g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M64 68 L74 46 L99 50 L102 76 L79 86 Z"/><path d="M74 46 L65 34"/><path d="M74 46 L84 34"/><path d="M102 76 L115 84"/><path d="M100 80 L113 88"/><path d="M64 68 L44 68 L36 78 L24 82"/><path d="M24 82 L11 89"/><path d="M24 82 L37 89"/><path d="M11 89 L11 95"/><path d="M37 89 L37 95"/><path d="M16 107 L24 111 L32 107"/></g><text x="63" y="31" text-anchor="end">Me</text><text x="86" y="31">Me</text><text x="118" y="90">O</text><text x="11" y="103" text-anchor="middle">O</text><text x="37" y="103" text-anchor="middle">O</text></svg>',
+"U2":'<svg viewBox="-12 0 176 118" style="width:176px;max-width:100%;height:auto" role="img" aria-label="A2"><g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M64 68 L74 46 L99 50 L102 76 L79 86 Z"/><path d="M64 68 L40 58 L44 34 L68 26 L74 46"/><path d="M40 58 L27 51"/><path d="M40 58 L27 66"/><path d="M102 76 L115 84"/><path d="M100 80 L113 88"/><polygon points="44.0,34.0 41.2,18.3 36.8,19.7" fill="currentColor" stroke="none"/></g><text x="24" y="50" text-anchor="end">Me</text><text x="24" y="69" text-anchor="end">Me</text><text x="118" y="90">O</text><text x="36" y="16" text-anchor="end">OH</text></svg>',
+"U3":'<svg viewBox="-12 0 176 118" style="width:176px;max-width:100%;height:auto" role="img" aria-label="A3"><g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M64 68 L74 46 L99 50 L102 76 L79 86 Z"/><path d="M64 68 L40 58 L44 34 L68 26 L74 46"/><path d="M47 38 L66 32"/><path d="M40 58 L27 51"/><path d="M40 58 L27 66"/><path d="M102 76 L115 84"/><path d="M100 80 L113 88"/></g><text x="24" y="50" text-anchor="end">Me</text><text x="24" y="69" text-anchor="end">Me</text><text x="118" y="90">O</text></svg>',
+"U4":'<svg viewBox="-12 0 176 120" style="width:176px;max-width:100%;height:auto" role="img" aria-label="A4"><g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M64 68 L74 46 L99 50 L102 76 L79 86 Z"/><path d="M64 68 L40 58 L44 34 L68 26 L74 46"/><path d="M47 38 L66 32"/><path d="M40 58 L27 51"/><path d="M40 58 L27 66"/><path d="M99 50 L112 41"/><path d="M101 54 L114 45"/><polygon points="79.0,86.0 80.8,101.6 85.2,100.4" fill="currentColor" stroke="none"/></g><text x="24" y="50" text-anchor="end">Me</text><text x="24" y="69" text-anchor="end">Me</text><text x="117" y="44">O</text></svg>',
+"U5":'<svg viewBox="-12 0 184 152" style="width:184px;max-width:100%;height:auto" role="img" aria-label="A5"><g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M64 68 L74 46 L99 50 L102 76 L79 86 Z"/><path d="M64 68 L40 58 L44 34 L68 26 L74 46"/><path d="M47 38 L66 32"/><path d="M40 58 L27 51"/><path d="M40 58 L27 66"/><path d="M99 50 L112 41"/><path d="M101 54 L114 45"/><path d="M79 86 L72 100 L58 112"/><path d="M58 112 L45 119"/><path d="M58 112 L71 119"/><path d="M45 119 L45 125"/><path d="M71 119 L71 125"/><path d="M50 137 L58 141 L66 137"/></g><text x="24" y="50" text-anchor="end">Me</text><text x="24" y="69" text-anchor="end">Me</text><text x="117" y="44">O</text><text x="45" y="133" text-anchor="middle">O</text><text x="71" y="133" text-anchor="middle">O</text></svg>',
+"U6":'<svg viewBox="-12 0 178 140" style="width:178px;max-width:100%;height:auto" role="img" aria-label="A6"><g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M64 68 L74 46 L99 50 L102 76 L79 86 Z"/><path d="M64 68 L40 58 L44 34 L68 26 L74 46"/><path d="M64 68 L45 86 L52 110 L76 108 L79 86"/><path d="M47 38 L66 32"/><path d="M40 58 L27 51"/><path d="M40 58 L27 66"/><path d="M99 50 L112 41"/><path d="M101 54 L114 45"/><polygon points="52.0,110.0 41.1,121.7 44.9,124.3" fill="currentColor" stroke="none"/></g><text x="24" y="50" text-anchor="end">Me</text><text x="24" y="69" text-anchor="end">Me</text><text x="117" y="44">O</text><text x="40" y="126" text-anchor="end">OH</text></svg>',
+"U7":'<svg viewBox="-12 0 198 172" style="width:198px;max-width:100%;height:auto" role="img" aria-label="A7"><g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M64 68 L74 46 L99 50 L102 76 L79 86 Z"/><path d="M64 68 L40 58 L44 34 L68 26 L74 46"/><path d="M64 68 L45 86 L52 110 L76 108 L79 86"/><path d="M47 38 L66 32"/><path d="M40 58 L27 51"/><path d="M40 58 L27 66"/><path d="M99 50 L112 41"/><path d="M101 54 L114 45"/><path d="M52 110 L49 121"/><path d="M52 130 L62 138"/><path d="M60 138 L60 152"/><path d="M64 138 L64 152"/><path d="M62 138 L76 134"/><path d="M88 132 L94.0 132.0"/><path d="M94.0 132.0 L103.0 116.4 L121.0 116.4 L130.0 132.0 L121.0 147.6 L103.0 147.6 Z"/><path d="M98.1 132.0 L105.1 120.0"/><path d="M118.9 120.0 L125.9 132.0"/><path d="M118.9 144.0 L105.1 144.0"/><path d="M130.0 132.0 L146.0 132.0"/></g><text x="24" y="50" text-anchor="end">Me</text><text x="24" y="69" text-anchor="end">Me</text><text x="117" y="44">O</text><text x="46" y="129" text-anchor="middle">O</text><text x="62" y="162" text-anchor="middle">S</text><text x="82" y="135" text-anchor="middle">O</text><text x="149.0" y="135.0">Me</text></svg>',
+"U7b":'<svg viewBox="-12 0 178 132" style="width:178px;max-width:100%;height:auto" role="img" aria-label="Chugaev"><g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M64 68 L74 46 L99 50 L102 76 L79 86 Z"/><path d="M64 68 L40 58 L44 34 L68 26 L74 46"/><path d="M64 68 L45 86 L52 110 L76 108 L79 86"/><path d="M47 38 L66 32"/><path d="M55 104 L73 102"/><path d="M40 58 L27 51"/><path d="M40 58 L27 66"/><path d="M99 50 L112 41"/><path d="M101 54 L114 45"/></g><text x="24" y="50" text-anchor="end">Me</text><text x="24" y="69" text-anchor="end">Me</text><text x="117" y="44">O</text></svg>',
+"U8":'<svg viewBox="-12 0 198 132" style="width:198px;max-width:100%;height:auto" role="img" aria-label="A8"><g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M64 68 L74 46 L99 50 L102 76 L79 86 Z"/><path d="M64 68 L40 58 L44 34 L68 26 L74 46"/><path d="M64 68 L45 86 L52 110 L76 108 L79 86"/><path d="M47 38 L66 32"/><path d="M55 104 L73 102"/><path d="M40 58 L27 51"/><path d="M40 58 L27 66"/><polygon points="99.0,50.0 114.5,39.7 111.5,36.3" fill="currentColor" stroke="none"/><path d="M99 50 L114 59"/></g><text x="24" y="50" text-anchor="end">Me</text><text x="24" y="69" text-anchor="end">Me</text><text x="116" y="40">OTMS</text><text x="117" y="62">CN</text></svg>',
+"U9":'<svg viewBox="-12 0 182 132" style="width:182px;max-width:100%;height:auto" role="img" aria-label="A9"><g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M64 68 L74 46 L99 50 L102 76 L79 86 Z"/><path d="M64 68 L40 58 L44 34 L68 26 L74 46"/><path d="M64 68 L45 86 L52 110 L76 108 L79 86"/><path d="M47 38 L66 32"/><path d="M55 104 L73 102"/><path d="M40 58 L27 51"/><path d="M40 58 L27 66"/><path d="M95 54 L97 73"/><path d="M99 50 L114 42"/></g><text x="24" y="50" text-anchor="end">Me</text><text x="24" y="69" text-anchor="end">Me</text><text x="117" y="45">CN</text></svg>',
+"U10":'<svg viewBox="-12 0 182 132" style="width:182px;max-width:100%;height:auto" role="img" aria-label="A10"><g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M64 68 L74 46 L99 50 L102 76 L79 86 Z"/><path d="M64 68 L40 58 L44 34 L68 26 L74 46"/><path d="M64 68 L45 86 L52 110 L76 108 L79 86"/><path d="M47 38 L66 32"/><path d="M55 104 L73 102"/><path d="M40 58 L27 51"/><path d="M40 58 L27 66"/><polygon points="99.0,50.0 115.2,43.0 112.8,39.0" fill="currentColor" stroke="none"/></g><text x="24" y="50" text-anchor="end">Me</text><text x="24" y="69" text-anchor="end">Me</text><text x="117" y="44">CN</text></svg>',
+"U11":'<svg viewBox="-12 0 234 132" style="width:234px;max-width:100%;height:auto" role="img" aria-label="A11"><g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M64 68 L74 46 L99 50 L102 76 L79 86 Z"/><path d="M64 68 L40 58 L44 34 L68 26 L74 46"/><path d="M64 68 L45 86 L52 110 L76 108 L79 86"/><path d="M47 38 L66 32"/><path d="M55 104 L73 102"/><path d="M40 58 L27 51"/><path d="M40 58 L27 66"/><polygon points="99.0,50.0 114.5,39.7 111.5,36.3" fill="currentColor" stroke="none"/><path d="M99 50 L114 60 L129 51 L145 61"/></g><text x="24" y="50" text-anchor="end">Me</text><text x="24" y="69" text-anchor="end">Me</text><text x="116" y="40">CN</text><text x="148" y="64">OTMS</text></svg>',
+"U12":'<svg viewBox="-12 0 234 132" style="width:234px;max-width:100%;height:auto" role="img" aria-label="A12"><g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M64 68 L74 46 L99 50 L102 76 L79 86 Z"/><path d="M64 68 L40 58 L44 34 L68 26 L74 46"/><path d="M64 68 L45 86 L52 110 L76 108 L79 86"/><path d="M47 38 L66 32"/><path d="M55 104 L73 102"/><path d="M40 58 L27 51"/><path d="M40 58 L27 66"/><polygon points="99.0,50.0 114.5,39.7 111.5,36.3" fill="currentColor" stroke="none"/><path d="M99 50 L114 60 L129 51 L145 61"/></g><text x="24" y="50" text-anchor="end">Me</text><text x="24" y="69" text-anchor="end">Me</text><text x="116" y="40">CHO</text><text x="148" y="64">OTMS</text></svg>',
+"U13":'<svg viewBox="-12 0 208 132" style="width:208px;max-width:100%;height:auto" role="img" aria-label="A13"><g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M64 68 L74 46 L99 50 L102 76 L79 86 Z"/><path d="M64 68 L40 58 L44 34 L68 26 L74 46"/><path d="M64 68 L45 86 L52 110 L76 108 L79 86"/><path d="M47 38 L66 32"/><path d="M55 104 L73 102"/><path d="M40 58 L27 51"/><path d="M40 58 L27 66"/><polygon points="99.0,50.0 114.5,39.7 111.5,36.3" fill="currentColor" stroke="none"/><path d="M99 50 L114 60 L129 51 L145 61"/></g><text x="24" y="50" text-anchor="end">Me</text><text x="24" y="69" text-anchor="end">Me</text><text x="116" y="40">Me</text><text x="148" y="64">OH</text></svg>',
+"U14":'<svg viewBox="-12 0 208 140" style="width:208px;max-width:100%;height:auto" role="img" aria-label="A14"><g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M64 68 L74 46 L99 50 L102 76 L79 86 Z"/><path d="M64 68 L40 58 L44 34 L68 26 L74 46"/><path d="M64 68 L45 86 L52 110 L76 108 L79 86"/><path d="M47 38 L66 32"/><path d="M40 58 L27 51"/><path d="M40 58 L27 66"/><polygon points="52.0,110.0 41.1,121.7 44.9,124.3" fill="currentColor" stroke="none"/><polygon points="99.0,50.0 114.5,39.7 111.5,36.3" fill="currentColor" stroke="none"/><path d="M99 50 L114 60 L129 51 L145 61"/></g><text x="24" y="50" text-anchor="end">Me</text><text x="24" y="69" text-anchor="end">Me</text><text x="40" y="126" text-anchor="end">OH</text><text x="116" y="40">Me</text><text x="148" y="64">OH</text></svg>',
+"U15":'<svg viewBox="-12 0 226 140" style="width:226px;max-width:100%;height:auto" role="img" aria-label="A15"><g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M64 68 L74 46 L99 50 L102 76 L79 86 Z"/><path d="M64 68 L40 58 L44 34 L68 26 L74 46"/><path d="M64 68 L45 86 L52 110 L76 108 L79 86"/><path d="M47 38 L66 32"/><path d="M40 58 L27 51"/><path d="M40 58 L27 66"/><path d="M50 109 L42 121"/><path d="M54 111 L46 123"/><polygon points="99.0,50.0 114.5,39.7 111.5,36.3" fill="currentColor" stroke="none"/><path d="M99 50 L114 60 L129 51 L145 61"/><path d="M144 61 L157 52"/><path d="M146 64 L159 55"/></g><text x="24" y="50" text-anchor="end">Me</text><text x="24" y="69" text-anchor="end">Me</text><text x="38" y="126" text-anchor="end">O</text><text x="116" y="40">Me</text><text x="162" y="54">O</text></svg>',
+"Laurenene":'<svg viewBox="-12 0 196 142" style="width:196px;max-width:100%;height:auto" role="img" aria-label="Laurenene"><g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M64 68 L74 46 L99 50 L102 76 L79 86 Z"/><path d="M64 68 L40 58 L44 34 L68 26 L74 46"/><path d="M64 68 L45 86 L52 110 L76 108 L79 86"/><path d="M40 58 L27 51"/><path d="M40 58 L27 66"/><path d="M68 26 L90 18 L114 24 L126 44 L120 66 L102 76"/><path d="M111 28 L121 44"/><path d="M120 66 L133 72"/><path d="M118 70 L131 76"/><polygon points="90.0,18.0 92.2,5.0 87.8,5.0" fill="currentColor" stroke="none"/><polygon points="52.0,110.0 41.1,121.7 44.9,124.3" fill="currentColor" stroke="none"/></g><text x="24" y="50" text-anchor="end">Me</text><text x="24" y="69" text-anchor="end">Me</text><text x="90" y="2" text-anchor="middle">Me</text><text x="40" y="126" text-anchor="end">Me</text><text x="136" y="77">O</text></svg>',
+"BA0":'<svg viewBox="-2 0 166 114" style="width:166px;max-width:100%;height:auto" role="img" aria-label="1-Penten + Bromomaleic anhiđrit"><g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M24 38 L24 60"/><path d="M28 38 L28 60"/><path d="M24 60 L12 70 L24 82 L12 92"/><path d="M88 44 L114 36 L122 53"/><path d="M122 69 L114 86 L88 78 L88 44"/><path d="M93 49 L93 73"/><path d="M88 44 L76 32"/><path d="M114 36 L122 24"/><path d="M118 38 L126 26"/><path d="M114 86 L122 98"/><path d="M118 84 L126 96"/></g><text x="74" y="29" text-anchor="end">Br</text><text x="54" y="64" text-anchor="middle" font-size="14">+</text><text x="127" y="23">O</text><text x="127" y="102">O</text><text x="131" y="64" text-anchor="middle">O</text></svg>',
+"BA1":'<svg viewBox="6 0 164 114" style="width:164px;max-width:100%;height:auto" role="img" aria-label="A1"><g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M58 46 L86 46 L86 76 L58 76 Z"/><path d="M86 46 L112 36 L120 53"/><path d="M120 69 L112 86 L86 76"/><path d="M112 36 L120 24"/><path d="M116 38 L124 26"/><path d="M112 86 L120 98"/><path d="M116 84 L124 96"/><path d="M86 46 L86 30"/><path d="M58 76 L44 84 L32 76 L20 84"/></g><text x="125" y="23">O</text><text x="125" y="102">O</text><text x="129" y="64" text-anchor="middle">O</text><text x="86" y="24" text-anchor="middle">Br</text></svg>',
+"BA2":'<svg viewBox="6 0 168 114" style="width:168px;max-width:100%;height:auto" role="img" aria-label="A12"><g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M58 46 L86 46 L86 76 L58 76 Z"/><path d="M58 76 L44 84 L32 76 L20 84"/><path d="M86 46 L104 38"/><path d="M86 76 L104 84"/><path d="M86 46 L86 30"/></g><text x="107" y="40">COOH</text><text x="107" y="88">COOH</text><text x="86" y="24" text-anchor="middle">Br</text></svg>',
+"BA3":'<svg viewBox="6 0 168 114" style="width:168px;max-width:100%;height:auto" role="img" aria-label="A3"><g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M58 46 L86 46 L86 76 L58 76 Z"/><path d="M58 76 L44 84 L32 76 L20 84"/><path d="M86 46 L104 38"/><path d="M86 76 L104 84"/><path d="M86 46 L86 30"/></g><text x="107" y="40">CO₂Me</text><text x="107" y="88">CO₂Me</text><text x="86" y="24" text-anchor="middle">Br</text></svg>',
+"BA4":'<svg viewBox="6 0 168 114" style="width:168px;max-width:100%;height:auto" role="img" aria-label="A4"><g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M58 46 L86 46 L86 76 L58 76 Z"/><path d="M58 76 L44 84 L32 76 L20 84"/><path d="M86 46 L104 38"/><path d="M86 76 L104 84"/><path d="M64 52 L64 70"/></g><text x="107" y="40">CO₂Me</text><text x="107" y="88">CO₂Me</text></svg>',
+"BA5":'<svg viewBox="6 0 168 114" style="width:168px;max-width:100%;height:auto" role="img" aria-label="A5"><g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M58 46 L86 46 L86 76 L58 76 Z"/><path d="M58 76 L44 84 L32 76 L20 84"/><path d="M86 46 L104 38"/><path d="M86 76 L104 84"/><path d="M64 52 L64 70"/></g><text x="107" y="40">COOH</text><text x="107" y="88">COOH</text></svg>',
+"BB0":'<svg viewBox="16 0 146 124" style="width:146px;max-width:100%;height:auto" role="img" aria-label="4-Etylxiclohexanon"><g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M72 30 L96 44 L96 72 L72 86 L48 72 L48 44 Z"/><path d="M70 30 L70 16"/><path d="M74 30 L74 16"/><path d="M72 86 L72 102 L58 110"/></g><text x="72" y="12" text-anchor="middle">O</text></svg>',
+"BB1":'<svg viewBox="16 0 172 124" style="width:172px;max-width:100%;height:auto" role="img" aria-label="B1"><g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M72 30 L96 44 L96 72 L72 86 L48 72 L48 44 Z"/><path d="M70 30 L70 16"/><path d="M74 30 L74 16"/><path d="M72 86 L72 102 L58 110"/><path d="M96 44 L112 36"/></g><text x="72" y="12" text-anchor="middle">O</text><text x="115" y="39">CO₂Me</text></svg>',
+"BB2":'<svg viewBox="4 0 186 124" style="width:186px;max-width:100%;height:auto" role="img" aria-label="B2"><g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M72 30 L96 44 L96 72 L72 86 L48 72 L48 44 Z"/><path d="M70 30 L70 16"/><path d="M74 30 L74 16"/><path d="M72 86 L72 102 L58 110"/><path d="M96 44 L112 36"/><path d="M48 44 L34 36"/><path d="M96 44 L96 28"/></g><text x="72" y="12" text-anchor="middle">O</text><text x="115" y="39">CO₂Me</text><text x="31" y="38" text-anchor="end">Br</text><text x="96" y="23" text-anchor="middle">Br</text></svg>',
+"BB3":'<svg viewBox="16 0 180 114" style="width:180px;max-width:100%;height:auto" role="img" aria-label="B3"><g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M74 34 L98 52 L88 80 L60 80 L50 52 Z"/><path d="M74 40 L92 54"/><path d="M60 80 L48 94 L34 86"/><path d="M74 34 L74 18"/><path d="M98 52 L114 48"/></g><text x="74" y="14" text-anchor="middle">CO₂Me</text><text x="117" y="51">CO₂Me</text></svg>',
+"BB4":'<svg viewBox="16 0 180 114" style="width:180px;max-width:100%;height:auto" role="img" aria-label="B4"><g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M74 34 L98 52 L88 80 L60 80 L50 52 Z"/><path d="M74 40 L92 54"/><path d="M60 80 L48 94 L34 86"/><path d="M74 34 L74 18"/><path d="M98 52 L114 48"/></g><text x="74" y="14" text-anchor="middle">CH₂OH</text><text x="117" y="51">CH₂OH</text></svg>',
+"BC1":'<svg viewBox="-12 0 210 124" style="width:210px;max-width:100%;height:auto" role="img" aria-label="C1"><g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M28 46 L50 46 L50 76 L28 76 Z"/><path d="M33 51 L33 71"/><path d="M28 76 L17 85 L6 77 L-4 85"/><path d="M50 46 L68 36 L81 36"/><path d="M95 36 L106 36 L122 46"/><path d="M66 36 L66 22"/><path d="M70 36 L70 22"/><path d="M50 76 L68 86 L81 86"/><path d="M95 86 L106 86 L122 76"/><path d="M66 86 L66 100"/><path d="M70 86 L70 100"/><path d="M122 46 L148 38 L162 61 L148 84 L122 76 Z"/><path d="M127 51 L127 71"/><path d="M162 61 L175 70 L187 62"/></g><text x="68" y="18" text-anchor="middle">O</text><text x="68" y="110" text-anchor="middle">O</text><text x="88" y="40" text-anchor="middle">O</text><text x="88" y="90" text-anchor="middle">O</text></svg>',
+"BC2":'<svg viewBox="-12 0 184 128" style="width:184px;max-width:100%;height:auto" role="img" aria-label="C2"><g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M30 48 L56 48 L56 78 L30 78 Z"/><path d="M56 48 L86 48 L86 78 L56 78"/><path d="M86 48 L114 40 L128 63 L114 86 L86 78"/><path d="M30 78 L18 87 L7 79 L-4 87"/><path d="M128 63 L141 72 L153 64"/><path d="M56 48 L56 28 L65 23"/><path d="M77 23 L86 28 L86 48"/><path d="M55 29 L43 22"/><path d="M57 26 L45 19"/><path d="M56 78 L56 98 L65 103"/><path d="M77 103 L86 98 L86 78"/><path d="M55 97 L43 104"/><path d="M57 100 L45 107"/></g><text x="41" y="19" text-anchor="end">O</text><text x="41" y="111" text-anchor="end">O</text><text x="71" y="23" text-anchor="middle">O</text><text x="71" y="109" text-anchor="middle">O</text></svg>',
+"LX0":'<svg viewBox="0 0 128 110" style="width:128px;max-width:100%;height:auto" role="img" aria-label="m-Xylen"><g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M64.0 42.0 L84.8 54.0 L84.8 78.0 L64.0 90.0 L43.2 78.0 L43.2 54.0 Z"/><path d="M64.0 47.3 L80.2 56.6"/><path d="M80.2 75.4 L64.0 84.7"/><path d="M47.8 75.4 L47.8 56.6"/><path d="M43.2 54.0 L28.2 46.0"/><path d="M84.8 54.0 L99.8 46.0"/></g></svg>',
+"LX1":'<svg viewBox="0 0 128 118" style="width:128px;max-width:100%;height:auto" role="img" aria-label="2-Nitro-1,3-đimetylbenzen"><g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M64.0 46.0 L84.8 58.0 L84.8 82.0 L64.0 94.0 L43.2 82.0 L43.2 58.0 Z"/><path d="M64.0 51.3 L80.2 60.6"/><path d="M80.2 79.4 L64.0 88.7"/><path d="M47.8 79.4 L47.8 60.6"/><path d="M43.2 58.0 L28.2 50.0"/><path d="M84.8 58.0 L99.8 50.0"/><path d="M64.0 46.0 L64.0 29.0"/></g><text x="64.0" y="23.0" text-anchor="middle">NO₂</text></svg>',
+"LX2":'<svg viewBox="0 0 128 118" style="width:128px;max-width:100%;height:auto" role="img" aria-label="2,6-Đimetylanilin"><g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M64.0 46.0 L84.8 58.0 L84.8 82.0 L64.0 94.0 L43.2 82.0 L43.2 58.0 Z"/><path d="M64.0 51.3 L80.2 60.6"/><path d="M80.2 79.4 L64.0 88.7"/><path d="M47.8 79.4 L47.8 60.6"/><path d="M43.2 58.0 L28.2 50.0"/><path d="M84.8 58.0 L99.8 50.0"/><path d="M64.0 46.0 L64.0 29.0"/></g><text x="64.0" y="23.0" text-anchor="middle">NH₂</text></svg>',
+"LX3":'<svg viewBox="0 0 164 120" style="width:164px;max-width:100%;height:auto" role="img" aria-label="2-Clo-N-(2,6-đimetylphenyl)axetamit"><g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M54.0 51.0 L73.9 62.5 L73.9 85.5 L54.0 97.0 L34.1 85.5 L34.1 62.5 Z"/><path d="M54.0 56.1 L69.5 65.0"/><path d="M69.5 83.0 L54.0 91.9"/><path d="M38.5 83.0 L38.5 65.0"/><path d="M34.1 62.5 L19.1 54.5"/><path d="M73.9 62.5 L88.9 54.5"/><path d="M54.0 51.0 L62 41"/><path d="M74 36 L90 36"/><path d="M90 36 L108 48 L124 38"/><path d="M88 36 L88 22"/><path d="M92 36 L92 22"/></g><text x="66" y="40" text-anchor="middle">HN</text><text x="90" y="17" text-anchor="middle">O</text><text x="127" y="40">Cl</text></svg>',
+"Lidocain":'<svg viewBox="0 0 180 120" style="width:180px;max-width:100%;height:auto" role="img" aria-label="Lidocain"><g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M52.0 51.0 L71.9 62.5 L71.9 85.5 L52.0 97.0 L32.1 85.5 L32.1 62.5 Z"/><path d="M52.0 56.1 L67.5 65.0"/><path d="M67.5 83.0 L52.0 91.9"/><path d="M36.5 83.0 L36.5 65.0"/><path d="M32.1 62.5 L17.1 54.5"/><path d="M71.9 62.5 L86.9 54.5"/><path d="M52.0 51.0 L60 41"/><path d="M72 36 L88 36"/><path d="M88 36 L106 48 L120 40"/><path d="M86 36 L86 22"/><path d="M90 36 L90 22"/><path d="M135 32 L148 24 L162 32"/><path d="M132 43 L140 56 L154 50"/></g><text x="64" y="40" text-anchor="middle">HN</text><text x="88" y="17" text-anchor="middle">O</text><text x="128" y="40" text-anchor="middle">N</text></svg>'
+};
+const R=20,Z=Math.PI/3,f1=v=>+v.toFixed(1);
+const E=[[40,0,""],[50,-17.3,""],[60,0,"O"],[50,17.3,""],[60,34.6,""],[50,51.9,"O"],[80,34.6,"O"],[90,17.3,""],[110,17.3,""]];
+const EB=[[0,1,1],[0,2,1],[0,3,1],[2,3,1],[3,4,1],[4,5,2],[4,6,1],[6,7,1],[7,8,1]];
+function parse(s){
+  let i=0;
+  function ch(){
+    let f=null,pv=null,o=1;
+    while(i<s.length&&s[i]!==")"){
+      const c=s[i];
+      if(c==="("){i++;let b=1;if(s[i]==="="||s[i]==="#"){b=s[i]==="="?2:3;i++}const n=ch();i++;pv.k.push({o:b,n:n,m:0});continue}
+      if(c==="="||c==="#"){o=c==="="?2:3;i++;continue}
+      const t=/^(C|[NOSH][H₀-₉⁺⁻]*)/.exec(s.slice(i))[0];i+=t.length;
+      const n={l:t,k:[]};
+      if(pv)pv.k.push({o:o,n:n,m:1});else f=n;
+      pv=n;o=1;
+    }
+    return f;
+  }
+  return ch();
+}
+function lay(n,x,y,th,t,par,f,od){
+  const p={x:x,y:y,l:n.l==="C"?"":n.l};f.a.push(p);
+  if(par)f.b.push({p:par,q:p,o:od});
+  n.k.forEach(c=>{
+    const tr=c.o===3?0:c.m?-t:t,d=th+tr;
+    lay(c.n,x+R*Math.cos(d),y+R*Math.sin(d),d,c.o===3?t:tr,p,f,c.o);
+  });
+}
+const lt=l=>l.replace("⁺",'<tspan dy="-4" font-size="9">+</tspan>').replace("⁻",'<tspan dy="-4" font-size="9">−</tspan>');
+function at(p){
+  if(!p.l)return"";
+  let l=p.l,a="middle",x=p.x;
+  if(l.length>1&&!/^[NOS][⁺⁻]$/.test(l)){
+    if(p.rf){
+      const m=/^([NOS])(H[₀-₉]*)$/.exec(l);
+      if(m){l=m[2]+m[1];a="end";x+=5}
+      else{a="end";x+=5}
+    }else{a="start";x-=5}
+  }
+  return '<text x="'+f1(x)+'" y="'+f1(-p.y)+'" dy=".35em" text-anchor="'+a+'">'+sv(lt(l))+'</text>';
+}
+const sg=(a,b)=>'<path d="M'+f1(a[0])+' '+f1(-a[1])+'L'+f1(b[0])+' '+f1(-b[1])+'"/>';
+function bd(b){
+  const p=b.p,q=b.q,dx=q.x-p.x,dy=q.y-p.y,d=Math.hypot(dx,dy),ux=dx/d,uy=dy/d,tp=p.l?7:0,tq=q.l?7:0;
+  const x1=p.x+ux*tp,y1=p.y+uy*tp,x2=q.x-ux*tq,y2=q.y-uy*tq;
+  return (b.o===1?[0]:b.o===2?[-2.4,2.4]:[-2.8,0,2.8]).map(k=>sg([x1-uy*k,y1+ux*k],[x2-uy*k,y2+ux*k])).join("");
+}
+const V=[0,1,2,3,4,5].map(k=>[R*Math.cos(k*Z),R*Math.sin(k*Z)]);
+let RG=V.map((a,k)=>sg(a,V[(k+1)%6])).join("");
+[1,3,5].forEach(k=>{const a=V[k],b=V[(k+1)%6],mx=(a[0]+b[0])/2,my=(a[1]+b[1])/2,h=Math.hypot(mx,my),ix=-mx/h*4,iy=-my/h*4,dx=b[0]-a[0],dy=b[1]-a[1];RG+=sg([a[0]+dx*.14+ix,a[1]+dy*.14+iy],[b[0]-dx*.14+ix,b[1]-dy*.14+iy])});
+function mol(n){
+  if(CUSTOM_SVG[n]){
+    return '<figure>'+CUSTOM_SVG[n]+'<figcaption>'+(N[n]||n)+'<br><b>'+fx(P[n]||"")+'</b></figcaption></figure>';
+  }
+  const m=M[n]||[],o={a:[],b:[]};
+  [0,1].forEach(i=>{
+    const s=m[i];if(!s)return;
+    const f={a:[],b:[]},v={x:R,y:0,l:""};
+    if(s==="EP"){f.a=E.map(e=>({x:e[0],y:e[1],l:e[2]}));EB.forEach(e=>f.b.push({p:f.a[e[0]],q:f.a[e[1]],o:e[2]}))}
+    else lay(parse(s),2*R,0,0,-Z,null,f,1);
+    f.b.push({p:v,q:f.a[0],o:1});f.a.push(v);
+    if(i===0)f.a.forEach(p=>{p.x=-p.x;p.y=-p.y;p.rf=1});
+    o.a.push(...f.a);o.b.push(...f.b);
+  });
+  const xs=o.a.map(p=>p.x),x0=Math.floor(Math.min(-R,...xs)-22),w=Math.ceil(Math.max(R,...xs)+22)-x0;
+  return '<figure><svg viewBox="'+x0+' -62 '+w+' 124" style="width:'+w+'px;max-width:100%;height:auto" role="img" aria-label="Cấu trúc '+n+'"><g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round">'+RG+o.b.map(bd).join("")+'</g>'+o.a.map(at).join("")+'</svg><figcaption>'+(N[n]||n)+'<br><b>'+fx(P[n]||"")+'</b></figcaption></figure>';
+}
+const $=id=>document.getElementById(id);
+function show(i){
+  [...$("tabs").children].forEach(b=>b.setAttribute("aria-selected",+b.dataset.i===i));
+  $("panel").innerHTML='<p class="desc">'+D[i].t+'</p>'+D[i].r.map(r=>
+    (r.h?'<h3>'+r.h+'</h3>':'')+
+    (r.ae?'<div class="bar"><span style="width:'+r.ae+'%"></span></div><p class="desc">Hiệu suất nguyên tử ≈ '+r.ae+'%</p>':'')+
+    '<div class="rxn ov">'+[r.s[0][1]].concat(r.s.map(s=>s[2])).map(n=>mol(n)).join('<span class="ar">→</span>')+'</div><ol class="steps">'+r.s.map((s,j)=>'<li class="step"><div class="n">'+(j+1)+'</div><div class="b"><h4>'+s[0]+'</h4><div class="rx2">'+mol(s[1])+'<div class="dn"><b>↓</b><span class="cond">'+fx(s[3])+'</span></div>'+mol(s[2])+'</div><details><summary>Vì sao chọn cách này?</summary><p>'+fx(s[4])+'</p></details></div></li>').join("")+'</ol>'
+  ).join("");
+}
+const C={dp:["Dược phẩm","Thuốc giảm đau, gây tê và kháng viêm, tổng hợp từ nguyên liệu đơn giản."],tn:["Hợp chất tự nhiên","Hương liệu và ankaloit có trong thực vật, tái tạo bằng tổng hợp. Chuỗi phức tạp hơn xem thêm ở Chemistry By Design."]};
+$("cats").innerHTML=Object.keys(C).map(k=>'<a class="cat" href="#'+k+'" data-route="'+k+'"><h3>'+C[k][0]+'</h3><p>'+C[k][1]+'</p><p class="m">'+D.filter(d=>d.c===k).map(d=>d.k).join(", ")+'</p></a>').join("")+'<a class="cat" href="#lab" data-route="lab"><h3>Luyện tập</h3><p>Thẻ tự kiểm tra, bốn nguyên tắc thiết kế và máy tính hiệu suất.</p></a>';
+
+function route(target){
+  const h=target||(location.hash?location.hash.slice(1):"home");
+  const v=C[h]?"cat":h==="lab"?"lab":"home";
+  ["home","cat","lab"].forEach(x=>$("v-"+x).hidden=x!==v);
+  const cur=C[h]||h==="lab"?h:"home";
+  [...$("nav").querySelectorAll("a")].forEach(a=>{
+    if((a.dataset.route||a.getAttribute("href").slice(1))===cur)a.setAttribute("aria-current","page");
+    else a.removeAttribute("aria-current");
+  });
+  if(v==="cat"){
+    $("ct").textContent=C[h][0];$("cd").textContent=C[h][1];$("tabs").innerHTML="";
+    D.forEach((d,i)=>{if(d.c!==h)return;const b=document.createElement("button");b.type="button";b.textContent=d.k;b.dataset.i=i;b.setAttribute("role","tab");b.onclick=()=>show(i);$("tabs").appendChild(b)});
+    show(+$("tabs").firstChild.dataset.i);
+  }
+  try{scrollTo(0,0)}catch(e){}
+}
+document.addEventListener("click",e=>{
+  const a=e.target.closest&&e.target.closest("a[data-route], a[href^='#']");
+  if(!a)return;
+  const target=a.dataset.route||a.getAttribute("href").slice(1);
+  if(!target)return;
+  e.preventDefault();
+  route(target);
+  try{history.replaceState(null,"","#"+target)}catch(err){}
+});
+addEventListener("hashchange",()=>route());
+route();
+
+(function initTheme(){
+  const btn=$("theme-toggle"),root=document.documentElement;
+  const sysDark=()=>matchMedia&&matchMedia("(prefers-color-scheme: dark)").matches;
+  const curTheme=()=>root.getAttribute("data-theme")||(sysDark()?"dark":"light");
+  const sync=()=>{const d=curTheme()==="dark";btn.textContent=d?"Sáng":"Tối";btn.setAttribute("aria-pressed",String(d))};
+  try{const saved=localStorage.getItem("khh-theme");if(saved==="dark"||saved==="light")root.setAttribute("data-theme",saved)}catch(e){}
+  sync();
+  btn.onclick=()=>{
+    const next=curTheme()==="dark"?"light":"dark";
+    root.setAttribute("data-theme",next);
+    try{localStorage.setItem("khh-theme",next)}catch(e){}
+    sync();
+  };
+})();
+function calc(){
+  const n=+$("n").value,y=+$("y").value,r=Math.pow(y/100,n)*100,v=r<10?r.toFixed(1):String(Math.round(r));
+  $("vn").textContent=n;$("vy").textContent=y+"%";
+  $("res").textContent=v+"%";
+  $("txt").textContent="Từ 100 mol chất đầu chỉ thu được khoảng "+v+" mol sản phẩm cuối nếu mỗi bước đạt "+y+"% (tỉ lệ mol 1:1).";
+}
+const F=[];
+D.forEach(d=>d.r.forEach(r=>r.s.forEach((s,j)=>F.push({d:d.k+(r.h?" – "+r.h.split(":")[0]:""),j:j+1,n:r.s.length,s:s}))));
+let fm=0,fi=-1,fr=false;
+const Q=c=>'<figure><div class="q">?</div><figcaption>'+c+'</figcaption></figure>';
+function fl(){
+  const c=F[fi],s=c.s,h=!fr;
+  $("fc").innerHTML='<p class="desc">'+c.d+' – bước '+c.j+'/'+c.n+'</p><div class="rx2">'+(h&&fm===0?Q("Chất đầu?"):mol(s[1]))+'<div class="dn"><b>↓</b><span class="cond">'+(h&&fm===1?"Tác nhân: ?":fx(s[3]))+'</span></div>'+(h&&fm===2?Q("Sản phẩm?"):mol(s[2]))+'</div>'+(fr?'<p class="desc"><b>'+s[0]+'.</b> '+fx(s[4])+'</p>':'');
+}
+function next(){
+  let k;do{k=Math.floor(Math.random()*F.length)}while(k===fi);
+  fi=k;fr=false;[...$("fm").children].forEach((b,j)=>b.setAttribute("aria-selected",j===fm));fl();
+}
+["Đoán chất đầu","Đoán tác nhân","Đoán sản phẩm"].forEach((t,i)=>{
+  const b=document.createElement("button");
+  b.type="button";
+  b.textContent=t;
+  b.setAttribute("role","tab");
+  b.onclick=()=>{fm=i;next()};
+  $("fm").appendChild(b);
+});
+$("rv").onclick=()=>{fr=true;fl()};$("nx").onclick=next;next();
+$("n").oninput=calc;$("y").oninput=calc;calc();
+</script>
+</body>
+</html>
